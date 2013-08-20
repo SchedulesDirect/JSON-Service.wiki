@@ -14,7 +14,7 @@ DateTime responses are in "Z" / UTC time. There are no Daylight Saving Time adju
 When a client wishes to obtain data from the server, it should first connect to "$baseurl/request.php" and provide login credentials.
 
 <code>
-{"request":{"password":"{sha1_hexpassword}","username":"user@example.com"},"object":"randhash","action":"get","api":20130311}
+{"request":{"password":"{sha1_hexpassword}","username":"user@example.com"},"object":"randhash","action":"get","api":20130512}
 </code>
 
 The password field is the sha1_hex hash of the user's password, resulting in a 40-character string being passed to the server.
@@ -75,7 +75,7 @@ Using a grabber client:
 - Obtain the current status.
 - If the system status is "OFFLINE" then disconnect; all further processing will be rejected at the server. A client should not attempt to reconnect for 1 hour.
 - Obtain the list of headends for the postal code.
-- Allow the user to select which headends they want data for. Use the "add" function to add that headend to their account at Schedules Direct. A user may have 4 headends in their account. You may perform 6 adds in a 24 hour period.
+- Allow the user to select which headends they want data for. Use the "add" function to add that headend to their account at Schedules Direct. A user may have 4 headends in their account, but this can be modified by sending a request through the Schedules Direct ticket service. You may perform 6 adds in a 24 hour period.
 - Download the lineups for the headends. This will provide the user the mapping of channels, callsigns and station ids.
 - Allow the user to select which stations they wish to receive data for.
 - Send a request for the schedules for those station id's to the server.
@@ -104,12 +104,98 @@ Data updates occur six days a week, Monday through Saturday and are usually comp
 Send:
 
 <code>
-{"randhash":"f43948ea193d3b3bad987d9443da4441","object":"status","action":"get","api":20130311}
+{"randhash":"f43948ea193d3b3bad987d9443da4441","object":"status","action":"get","api":20130512}
 </code>
 
 The response from the server:
 
-{"account":{"expires":"2013-06-28T05:16:29Z","messages":[{"msgID":"1234567890123456789012","date":"2013-02-21T20:42:09Z","message":"This is a test of the message function."}],"maxHeadends":9999,"nextSuggestedConnectTime":"2013-02-25T09:57:46Z"},"headend":[{"ID":"4DTV","modified":"2013-02-19T18:45:31Z"},{"ID":"AFN","modified":"2013-02-19T18:45:03Z"},{"ID":"C-BAND","modified":"2013-02-19T18:44:42Z"},{"ID":"DISH561","modified":"2013-02-19T18:45:38Z"},{"ID":"DITV561","modified":"2013-02-19T18:45:38Z"},{"ID":"DITV602","modified":"2013-02-19T18:45:38Z"},{"ID":"FAVE","modified":"2013-02-19T18:45:37Z"},{"ID":"FTA","modified":"2013-02-19T19:22:54Z"},{"ID":"IL57303","modified":"2013-02-19T18:45:38Z"},{"ID":"NY55858","modified":"2013-02-19T18:45:38Z"},{"ID":"NY65256","modified":"2013-02-19T18:45:38Z"},{"ID":"PC:60030","modified":"2013-02-19T18:55:02Z"},{"ID":"PC:K1K0R3","modified":"2013-02-19T18:57:27Z"}],"lastDataUpdate":"2013-02-19T20:03:33Z","lastMetaDataUpdate":"2013-02-23T06:29:22Z","notifications":[{"msgID":"82879dda4f97981b154fb0","date":"2013-02-25T04:24:59Z","message":"2013-02-22: New data temporarily paused while import routine re-written."}],"systemStatus":[{"date":"2012-12-17T16:24:47Z","status":"Online","details":"All servers running normally."}],"response":"OK","code":200,"serverID":"AWS-micro.1"}
+{
+    "account": {
+        "expires": "2013-06-28T05:16:29Z",
+        "messages": [
+            {
+                "msgID": "1234567890123456789012",
+                "date": "2013-02-21T20:42:09Z",
+                "message": "This is a test of the message function."
+            }
+        ],
+        "maxHeadends": 9999,
+        "nextSuggestedConnectTime": "2013-02-25T09:57:46Z"
+    },
+    "headend": [
+        {
+            "ID": "4DTV",
+            "modified": "2013-02-19T18:45:31Z"
+        },
+        {
+            "ID": "AFN",
+            "modified": "2013-02-19T18:45:03Z"
+        },
+        {
+            "ID": "C-BAND",
+            "modified": "2013-02-19T18:44:42Z"
+        },
+        {
+            "ID": "DISH561",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "DITV561",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "DITV602",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "FAVE",
+            "modified": "2013-02-19T18:45:37Z"
+        },
+        {
+            "ID": "FTA",
+            "modified": "2013-02-19T19:22:54Z"
+        },
+        {
+            "ID": "IL57303",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "NY55858",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "NY65256",
+            "modified": "2013-02-19T18:45:38Z"
+        },
+        {
+            "ID": "PC:60030",
+            "modified": "2013-02-19T18:55:02Z"
+        },
+        {
+            "ID": "PC:K1K0R3",
+            "modified": "2013-02-19T18:57:27Z"
+        }
+    ],
+    "lastDataUpdate": "2013-02-19T20:03:33Z",
+    "lastMetaDataUpdate": "2013-02-23T06:29:22Z",
+    "notifications": [
+        {
+            "msgID": "82879dda4f97981b154fb0",
+            "date": "2013-02-25T04:24:59Z",
+            "message": "2013-02-22: New data temporarily paused while import routine re-written."
+        }
+    ],
+    "systemStatus": [
+        {
+            "date": "2012-12-17T16:24:47Z",
+            "status": "Online",
+            "details": "All servers running normally."
+        }
+    ],
+    "response": "OK",
+    "code": 200,
+    "serverID": "AWS-micro.1"
+}
 
 The status response contains the following information:
 * "account" - specific details about the account. "expires" is the "Z" date when the account will expire.
@@ -127,7 +213,7 @@ The status response contains the following information:
 Send:
 
 <code>
-{"request":"PC:60030","object":"headends","action":"get","api":20130311}
+{"request":"PC:60030","object":"headends","action":"get","api":20130512}
 </code>
 
 The response from the server:
@@ -141,7 +227,7 @@ If the randhash is included in the request, the server will reply with only the 
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"headends","action":"get","api":20130311}
+{"randhash":"{randhash}","object":"headends","action":"get","api":20130512}
 </code>
 
 The response from the server:
@@ -159,7 +245,7 @@ Provides the mapping of channels for a particular headend. Once initial configur
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"lineups","action":"get","api":20130311,"request":["IL57303","ECHOST"]}
+{"randhash":"{randhash}","object":"lineups","action":"get","api":20130512,"request":["IL57303","ECHOST"]}
 </code>
 
 The response from the server:
@@ -252,7 +338,7 @@ Provides the schedules for requested station id's for the next two weeks.
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"schedules","action":"get","api":20130311,"request":["10090","21249"]}
+{"randhash":"{randhash}","object":"schedules","action":"get","api":20130512,"request":["10090","21249"]}
 </code>
 
 In the above example, the client has requested the schedules for two stationIDs - 10090 and 21249. The server has been tested with thousands of stationIDs in a single request, but you are encouraged to chunk your requests if the client is not able to handle it because of network or CPU/memory considerations.
@@ -290,7 +376,7 @@ Once the client has downloaded the schedule and determined which programs it nee
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"programs","action":"get","api":20130311,"request":["EP000000060008","EP000000060015", etc]}
+{"randhash":"{randhash}","object":"programs","action":"get","api":20130512,"request":["EP000000060008","EP000000060015", etc]}
 </code>
 
 NOTE: The server has been tested with over 30,000 programID requests as a single transaction. This may overload the client, so you are encouraged to chunk your requests if necessary.
@@ -316,10 +402,12 @@ The "metadata" field is used as an alternate data source to the "syndicatedEpiso
 
 NOTE: As of 2013-02-21, the metadata field will be removed in the next API; clients will need to run the "get"->"metadata" function to download metadata.
 
+NOTE: As of API 20130709, the "get"->"metadata" function will be deprecated; metadata will be located within the program object.
+
 <h2>metadata</h2>
 
 Send:
-{"randhash":"60610a5d8d41de88450a4196a0f7b9dd","object":"metadata","action":"get","api":20130311}
+{"randhash":"60610a5d8d41de88450a4196a0f7b9dd","object":"metadata","action":"get","api":20130512}
 
 The response from the server:
 
@@ -339,7 +427,7 @@ The .zip file will contain a metadata file; inside the file will be entries that
 Send:
 
 <code>
-{"randhash":"{randhash","object":"headends","action":"add","api":20130311,"request":"ECHOST"}
+{"randhash":"{randhash","object":"headends","action":"add","api":20130512,"request":"ECHOST"}
 </code>
 
 The response from the server:
@@ -361,7 +449,7 @@ or
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"headends","action":"delete","api":20130311,"request":"ECHOST"}
+{"randhash":"{randhash}","object":"headends","action":"delete","api":20130512,"request":"ECHOST"}
 </code>
 
 The response from the server:
@@ -376,7 +464,7 @@ headend.","changesRemaining":3,"datetime":"2013-01-17T17:45:06Z"}
 Send:
 
 <code>
-{"request":["82879dda4f97981b154fb0"],"randhash":"becc0c226b1c261246d4a5871eba7f3c","object":"message","action":"delete","api":20130311}
+{"request":["82879dda4f97981b154fb0"],"randhash":"becc0c226b1c261246d4a5871eba7f3c","object":"message","action":"delete","api":20130512}
 </code>
 
 The response from the server:
@@ -393,7 +481,7 @@ The response from the server:
 Send:
 
 <code>
-{"request":{"newpassword":"{sha1_hex of new password}"},"randhash":"fed8ac3d1d14cf3b2e8948393c9f0b73","object":"password","action":"update","api":20130311}
+{"request":{"newpassword":"{sha1_hex of new password}"},"randhash":"fed8ac3d1d14cf3b2e8948393c9f0b73","object":"password","action":"update","api":20130512}
 </code>
 
 The response from the server:
@@ -417,7 +505,7 @@ The relevant fields in the request:
 
 Send:
 <code>
-{"request":{"source":"thetvdb","comment":"Please update as soon as possible.","suggested":"71256","current":"0","programID":"EP002930532006","field":"seriesid"},"randhash":"f0bb3abd4145942b76b316c5d654047e","object":"metadata","action":"update","api":20130311}
+{"request":{"source":"thetvdb","comment":"Please update as soon as possible.","suggested":"71256","current":"0","programID":"EP002930532006","field":"seriesid"},"randhash":"f0bb3abd4145942b76b316c5d654047e","object":"metadata","action":"update","api":20130512}
 </code>
 
 Response from server:
