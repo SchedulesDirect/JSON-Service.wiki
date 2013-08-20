@@ -3,7 +3,7 @@ Page originally copied from [Derek Battams' java grabber](http://sdjson.googleco
 
 NOTE: As of 2013-02-21, the API is now in open beta. Any user with a valid Schedules Direct login may use the API. Developers may send email to mailto:grabber@schedulesdirect.org for assistance, but the [Developers Corner](http://forums.schedulesdirect.org/viewforum.php?f=8) should be your first stop.
 
-This page describes API version 20130510.
+This page describes API version 20130512.
 
 As of 2012-12-30, the "baseurl" is "https://data2.schedulesdirect.org"
 
