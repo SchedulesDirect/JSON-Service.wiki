@@ -44,7 +44,7 @@ A typical request will contain the following fields:
 <tr>
 <td>api</td>
 <td>N</td>
-<td>The current API version is 20130311 - if not provided, then the server will reject the request.</td>
+<td>The current API version is 20130512 - if not provided, then the server will reject the request.</td>
 <td>&nbsp;</td>
 </tr>
 <tr>
