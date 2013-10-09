@@ -231,94 +231,7 @@ Send:
 </code>
 
 The response from the server:
-
-{
-    "account": {
-        "expires": "2013-06-28T05:16:29Z",
-        "messages": [
-            {
-                "msgID": "1234567890123456789012",
-                "date": "2013-02-21T20:42:09Z",
-                "message": "This is a test of the message function."
-            }
-        ],
-        "maxHeadends": 9999,
-        "nextSuggestedConnectTime": "2013-02-25T09:57:46Z"
-    },
-    "headend": [
-        {
-            "ID": "4DTV",
-            "modified": "2013-02-19T18:45:31Z"
-        },
-        {
-            "ID": "AFN",
-            "modified": "2013-02-19T18:45:03Z"
-        },
-        {
-            "ID": "C-BAND",
-            "modified": "2013-02-19T18:44:42Z"
-        },
-        {
-            "ID": "DISH561",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "DITV561",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "DITV602",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "FAVE",
-            "modified": "2013-02-19T18:45:37Z"
-        },
-        {
-            "ID": "FTA",
-            "modified": "2013-02-19T19:22:54Z"
-        },
-        {
-            "ID": "IL57303",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "NY55858",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "NY65256",
-            "modified": "2013-02-19T18:45:38Z"
-        },
-        {
-            "ID": "PC:60030",
-            "modified": "2013-02-19T18:55:02Z"
-        },
-        {
-            "ID": "PC:K1K0R3",
-            "modified": "2013-02-19T18:57:27Z"
-        }
-    ],
-    "lastDataUpdate": "2013-02-19T20:03:33Z",
-    "lastMetaDataUpdate": "2013-02-23T06:29:22Z",
-    "notifications": [
-        {
-            "msgID": "82879dda4f97981b154fb0",
-            "date": "2013-02-25T04:24:59Z",
-            "message": "2013-02-22: New data temporarily paused while import routine re-written."
-        }
-    ],
-    "systemStatus": [
-        {
-            "date": "2012-12-17T16:24:47Z",
-            "status": "Online",
-            "details": "All servers running normally."
-        }
-    ],
-    "response": "OK",
-    "code": 200,
-    "serverID": "AWS-micro.1"
-}
+{"account":{"expires":"2014-06-28T05:16:29Z","messages":[{"msgID":"1234567890123456789012","date":"2013-02-21T20:42:09Z","message":"This is a test of the message function."},{"msgID":"LaoGCi\/4flLETLtEiPw34w","date":"2013-05-17T16:00:02Z","message":"NOTE: Your headend (IL57303) has been deleted. Please reconfigure your account."}],"maxHeadends":9999,"nextSuggestedConnectTime":"2013-10-10T07:19:35Z"},"headend":[{"ID":"IL57303","modified":"2013-10-09T03:45:30Z"},{"ID":"PC:60030","modified":"2013-10-09T04:15:26Z"}],"lastDataUpdate":"2013-10-08T15:22:47Z","notifications":[],"systemStatus":[{"date":"2012-12-17T16:24:47Z","status":"Online","details":"All servers running normally."}],"response":"OK","code":0,"serverID":"AWS-micro.1"}
 
 The status response contains the following information:
 * "account" - specific details about the account. "expires" is the "Z" date when the account will expire.
@@ -326,7 +239,7 @@ The status response contains the following information:
 * "maxHeadends" - the maximum number of lineups headends for this user. A standard user account will have a maximum of 4 headends.
 * "nextSuggestedConnectTime" - the "Z" time when the client should next connect to check for data. Used to load balance access to the servers. "Prime time" hours in the United States are blocked out; you should not see a suggested connection time that falls between 6PM Eastern Time and 11PM Pacific time.
 * "headend" - information about the headends this user has configured. "ID" is the headend designation. The "modified" field indicates the last update. This field may be used by a client to determine whether it should download a new copy of the lineup so that the local copy reflects any channel moves / adds / changes from the provider.
-* "lastDataUpdate" / "lastMetaDataUpdate" - This field indicates when the last data update was made to the database. The client should cache this field. If the locally cached last data update is the same as the server date, then there is no new information and the client should disconnect. If the "lastMetaDataUpdate" date is the same as locally cached, then there are no metadata changes for any programs.
+* "lastDataUpdate" - This field indicates when the last data update was made to the database. The client should cache this field. If the locally cached last data update is the same as the server date, then there is no new information and the client should disconnect.
 * "notifications" - String array of global notifications, including system downtime and system status.
 * "systemStatus" - contains an array of last updated system status. The "date" field is the "as-of".
 * "response" and "code" - indicates whether the request was valid. The client should look for response codes.
@@ -345,22 +258,18 @@ The response from the server:
 
 The "data" field provides the headend ID and name for the headends that are valid for a location.
 
-If the randhash is included in the request, the server will reply with only the headends that the user has configured:
+To get back a list of subscribed headends:
 
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"headends","action":"get","api":20130512}
+{"randhash":"a5fb4a13a5ff429f9c59530be5feb883","request":{"country":"ZZ","postalcode":"Subscribed"},"object":"headends","action":"get","api":20130709}
 </code>
 
 The response from the server:
 
-{"response":"OK","code":200,"datetime":"2012-12-17T20:16:24Z","data":[{"headend":"0005995","Name":"Shaw
-Direct","Location":"Canada (East)
-Classic"},{"headend":"DISH561","Name":"DISH
-Jacksonville","Location":"Jacksonville"},{"headend":"DITV561","Name":"DIRECTV
-Jacksonville","Location":"Jacksonville"},{"headend":"IL57303","Name":"Comcast
-Lake Forest\/Waukegan","Location":"Lake Forest"}]}
+{"response":"OK","code":0,"serverID":"AWS-micro.1","datetime":"2013-10-09T15:30:35Z","data":[{"headend":"IL57303","name":"Comcast Lake Forest\/Waukegan","location":"Lake Forest"},{"headend":"PC:60030","name":"Antenna","location":"Over-the-air"}]}
+
 
 <h2>lineups</h2>
 Provides the mapping of channels for a particular headend. Once initial configuration has been completed, unless the "modified" date in the status request indicates that there has been a change, the client does not need to re-download the lineup.
@@ -368,7 +277,7 @@ Provides the mapping of channels for a particular headend. Once initial configur
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"lineups","action":"get","api":20130512,"request":["IL57303","ECHOST"]}
+{"randhash":"{randhash}","object":"lineups","action":"get","api":20130709,"request":["IL57303","ECHOST"]}
 </code>
 
 The response from the server:
