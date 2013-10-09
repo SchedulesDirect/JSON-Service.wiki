@@ -258,7 +258,14 @@ The response from the server:
 
 The "data" field provides the headend ID and name for the headends that are valid for a location.
 
-To get back a list of subscribed headends:
+Valid country values are "CA", "US" and "ZZ". "ZZ" is used for worldwide headends, such as Free-to-Air satellite and Internet streams.
+
+The "postalcode" field must:
+* begin with "PC:"
+* A postalcode in Canada must be the leftmost 4 characters of the postal code.
+* A zip code for the US must be 5 digits.
+
+To get back a list of headends the user has in their account:
 
 Send:
 
