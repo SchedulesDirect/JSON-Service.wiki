@@ -104,7 +104,7 @@ Data updates occur six days a week, Monday through Saturday and are usually comp
 Send:
 
 <code>
-{"randhash":"f43948ea193d3b3bad987d9443da4441","object":"status","action":"get","api":20130512}
+{"randhash":"f43948ea193d3b3bad987d9443da4441","object":"status","action":"get","api":20130709}
 </code>
 
 The response from the server:
