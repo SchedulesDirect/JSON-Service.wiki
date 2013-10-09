@@ -3,34 +3,34 @@ Page originally copied from [Derek Battams' java grabber](http://sdjson.googleco
 
 NOTE: As of 2013-02-21, the API is now in open beta. Any user with a valid Schedules Direct login may use the API. Developers may send email to mailto:grabber@schedulesdirect.org for assistance, but the [Developers Corner](http://forums.schedulesdirect.org/viewforum.php?f=8) should be your first stop.
 
-This page describes API version 20130512.
+This page describes API version 20130709.
 
 As of 2012-12-30, the "baseurl" is "https://data2.schedulesdirect.org"
 
-Requests are sent to the "$baseurl/request.php" page as JSON.
+Requests are sent to the "$baseurl/handleRequest.php" page as JSON.
 
 DateTime responses are in "Z" / UTC time. There are no Daylight Saving Time adjustments made in any DateTime values.
 
-When a client wishes to obtain data from the server, it should first connect to "$baseurl/request.php" and provide login credentials.
+When a client wishes to obtain data from the server, it should first connect to "$baseurl/handleRequest.php" and provide login credentials.
 
 <code>
 {"request":{"password":"{sha1_hexpassword}","username":"user@example.com"},"object":"randhash","action":"get","api":20130512}
 </code>
 
-The password field is the sha1_hex hash of the user's password, resulting in a 40-character string being passed to the server.
+The password field is the sha1_hex hash of the user's password, resulting in a 40-character string being passed to the server. The hash must be sent in lowercase.
 
 The server will respond with one of the following:
 
 <code>
-{"response":"OK","code":200,"randhash":"f43948ea193d3b3bad987d9443da4441"}
+{"response":"OK","code":0,"randhash":"f43948ea193d3b3bad987d9443da4441"}
 </code>
 
 <code>
-{"response":"ERROR","code":401,"message":"Invalid login information.","datetime":"2012-12-18T16:39:10Z"}
+{"response":"INVALID_USER","code":4003,"serverID":"AWS-micro.1","message":"Invalid user.","datetime":"2013-10-09T04:46:55Z"}
 </code>
 
 <code>
-{"response":"ERROR","code":401,"message":"Account expired.","datetime":"2012-12-18T20:57:37Z"}
+{"response":"ACCOUNT_EXPIRED","code":4001,"serverID":"AWS-micro.1","message":"Account expired.","datetime":"2013-10-09T04:50:39Z"}
 </code>
 
 The "randhash" response must be passed to the server for all requests.
@@ -44,7 +44,7 @@ A typical request will contain the following fields:
 <tr>
 <td>api</td>
 <td>N</td>
-<td>The current API version is 20130512 - if not provided, then the server will reject the request.</td>
+<td>The current API version is 20130709 - if not provided, then the server will reject the request.</td>
 <td>&nbsp;</td>
 </tr>
 <tr>
@@ -56,7 +56,7 @@ A typical request will contain the following fields:
 <tr>
 <td>object</td>
 <td>N</td>
-<td>Valid "get" objects are: "status", "headends", "lineups", "programs", "schedules", "metadata". Valid "add" objects are "headends". Valid "delete" objects are "headends", "message". Valid "update" objects are "metadata"</td>
+<td>Valid "get" objects are: "status", "headends", "lineups", "programs", "schedules". Valid "add" objects are "headends". Valid "delete" objects are "headends", "message". Valid "update" objects are "metadata"</td>
 <td>&nbsp;</td>
 </tr>
 <tr>
@@ -213,12 +213,12 @@ The status response contains the following information:
 Send:
 
 <code>
-{"request":"PC:60030","object":"headends","action":"get","api":20130512}
+{"randhash":"2c7b081e291651dac615cd38df6eca40","request":{"country":"US","postalcode":"PC:11358"},"object":"headends","action":"get","api":20130709}
 </code>
 
 The response from the server:
 
-{"response":"OK","code":200,"datetime":"2012-12-20T18:50:30Z","data":[{"headend":"4DTV","Name":"4DTV","Location":"USA"},{"headend":"AFN","Name":"AFN Satellite","Location":"USA"},{"headend":"C-BAND","Name":"C-Band","Location":"USA"},{"headend":"DITV","Name":"DIRECTV","Location":"USA"},{"headend":"ECHOST","Name":"DISH Network","Location":"USA"},{"headend":"FAVE","Name":"FAVE","Location":"USA"},{"headend":"GLOBCST","Name":"Globecast World TV","Location":"USA"},{"headend":"GLOBETV","Name":"MyGlobeTV","Location":"USA"},{"headend":"SKYANGL","Name":"Sky Angel Faith TV","Location":"USA"},{"headend":"FTA","Name":"Free-to-air satellite","Location":"Global"},{"headend":"IL57303","Name":"Comcast Lake Forest\/Waukegan","Location":"Lake Forest"},{"headend":"IL61078","Name":"Saddlebrook Farms","Location":"Grayslake"},{"headend":"IL63063","Name":"Comcast McHenry-New","Location":"Mchenry"},{"headend":"IL63463","Name":"Comcast Algonquin\/Elgin","Location":"Carpentersville"},{"headend":"IL67050","Name":"AT&T U-verse TV","Location":"Chicago"},{"headend":"DISH602","Name":"DISH Chicago","Location":"Chicago"},{"headend":"DITV602","Name":"DIRECTV Chicago","Location":"Chicago"},{"headend":"PC:60030","Name":"Antenna","Location":"Over-the-air"}]}
+{"response":"OK","code":0,"serverID":"AWS-micro.1","datetime":"2013-10-09T04:50:50Z","data":[{"headend":"FTA","name":"Free-to-air satellite","location":"Global"},{"headend":"4DTV","name":"4DTV","location":"USA"},{"headend":"AFN","name":"AFN Satellite","location":"USA"},{"headend":"C-BAND","name":"C-Band","location":"USA"},{"headend":"DITV","name":"DIRECTV","location":"USA"},{"headend":"ECHOST","name":"Dish Network","location":"USA"},{"headend":"FAVE","name":"FAVE","location":"USA"},{"headend":"GLOBCST","name":"Globecast World TV","location":"USA"},{"headend":"GLOBETV","name":"MyGlobeTV","location":"USA"},{"headend":"SKYANGL","name":"Sky Angel Faith TV","location":"USA"},{"headend":"RELAYTV","name":"RELAYTV","location":"USA"},{"headend":"DISH501","name":"DISH New York","location":"New York"},{"headend":"DITV501","name":"DIRECTV New York","location":"New York"},{"headend":"NY54362","name":"Time Warner Cable","location":"Brooklyn"},{"headend":"NY55858","name":"Time Warner Cable","location":"Jamaica"},{"headend":"NY65256","name":"Verizon Fios New York Plus","location":"New York"},{"headend":"NY67791","name":"Verizon Fios Queens","location":"Fresh Meadows"},{"headend":"PC:11358","name":"Antenna","location":"Over-the-air"}]}
 
 The "data" field provides the headend ID and name for the headends that are valid for a location.
 
