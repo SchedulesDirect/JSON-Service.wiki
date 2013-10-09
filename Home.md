@@ -98,6 +98,129 @@ Requesting only station id's and program id's that the user is interested in wil
 
 Data updates occur six days a week, Monday through Saturday and are usually complete by 10:00 Central Standard Time.
 
+Error Codes:
+
+The system may respond to a request and send back an error code.
+
+<style type="text/css">
+.tg-left { text-align: left; } .tg-right { text-align: right; } .tg-center { text-align: center; }
+.tg-bf { font-weight: bold; } .tg-it { font-style: italic; }
+.tg-table-plain { border-collapse: collapse; border-spacing: 0; font-size: 100%; font: inherit; }
+.tg-table-plain td { border: 1px #555 solid; padding: 10px; vertical-align: top; }
+</style>
+<table class="tg-table-plain">
+  <tr>
+    <th>Response</th>
+    <th>Internal Code</th>
+    <th>Error</th>
+  </tr>
+  <tr class="tg-even">
+    <td>OK</td>
+    <td>0</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>INVALID_JSON</td>
+    <td>1001</td>
+    <td>JSON decode error</td>
+  </tr>
+  <tr class="tg-even">
+    <td>API_VERSION_MISSING</td>
+    <td>1002</td>
+    <td>No API sent</td>
+  </tr>
+  <tr>
+    <td>INVALID_API_VERSION</td>
+    <td>1003</td>
+    <td>Wrong API</td>
+  </tr>
+  <tr class="tg-even">
+    <td>HASH_MISSING</td>
+    <td>1004</td>
+    <td>randhash wasn't sent</td>
+  </tr>
+  <tr>
+    <td>UNSUPPORTED_COMMAND</td>
+    <td>2000</td>
+    <td>Unsupported action</td>
+  </tr>
+  <tr class="tg-even">
+    <td>REQUIRED_ACTION_MISSING</td>
+    <td>2001</td>
+    <td>No action</td>
+  </tr>
+  <tr>
+    <td>REQUIRED_OBJECT_MISSING</td>
+    <td>2002</td>
+    <td>No object</td>
+  </tr>
+  <tr class="tg-even">
+    <td>REQUIRED_PARAMETER_INVALID</td>
+    <td>2003</td>
+    <td>Returned error text will contain specific information</td>
+  </tr>
+  <tr>
+    <td>DUPLICATE_HEADEND</td>
+    <td>2100</td>
+    <td>Adding a headend which is already in account</td>
+  </tr>
+  <tr class="tg-even">
+    <td>INVALID_HEADEND</td>
+    <td>2101</td>
+    <td>Requested a headend which isn't in the system</td>
+  </tr>
+  <tr>
+    <td>INVALID_HEADEND_DELETE</td>
+    <td>2102</td>
+    <td>Deleting a headend not in account</td>
+  </tr>
+  <tr class="tg-even">
+    <td>SERVICE_OFFLINE</td>
+    <td>3000</td>
+    <td>Service offline for maintenance</td>
+  </tr>
+  <tr>
+    <td>ACCOUNT_EXPIRED</td>
+    <td>4001</td>
+    <td>Account Expired</td>
+  </tr>
+  <tr class="tg-even">
+    <td>INVALID_HASH</td>
+    <td>4002</td>
+    <td>Wrong hash</td>
+  </tr>
+  <tr>
+    <td>INVALID_USER</td>
+    <td>4003</td>
+    <td>User account doesn't exist</td>
+  </tr>
+  <tr class="tg-even">
+    <td>ACCOUNT_LOCKOUT</td>
+    <td>4004</td>
+    <td>To many failed attempts to login</td>
+  </tr>
+  <tr>
+    <td>MAX_HEADEND_CHANGES_REACHED</td>
+    <td>4100</td>
+    <td>Max changes for lineup</td>
+  </tr>
+  <tr class="tg-even">
+    <td>MAX_HEADENDS</td>
+    <td>4101</td>
+    <td>Max headends in account reached</td>
+  </tr>
+  <tr>
+    <td>NO_HEADENDS</td>
+    <td>4102</td>
+    <td>User doesn't have headends in account</td>
+  </tr>
+  <tr class="tg-even">
+    <td>HCF</td>
+    <td>9999</td>
+    <td>Unknown error</td>
+  </tr>
+</table>
+
 <h1>GET</h1>
 <h2>status</h2>
 
