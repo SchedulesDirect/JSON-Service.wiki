@@ -14,7 +14,7 @@ DateTime responses are in "Z" / UTC time. There are no Daylight Saving Time adju
 When a client wishes to obtain data from the server, it should first connect to "$baseurl/handleRequest.php" and provide login credentials.
 
 <code>
-{"request":{"password":"{sha1_hexpassword}","username":"user@example.com"},"object":"randhash","action":"get","api":20130512}
+{"request":{"password":"{sha1_hexpassword}","username":"user@example.com"},"object":"randhash","action":"get","api":20130709}
 </code>
 
 The password field is the sha1_hex hash of the user's password, resulting in a 40-character string being passed to the server. The hash must be sent in lowercase.
