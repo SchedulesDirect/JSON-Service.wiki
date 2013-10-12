@@ -428,71 +428,38 @@ The "metadata" field is used as an alternate data source to the "syndicatedEpiso
 <h2>headends</h2>
 Send:
 
-<code>
-{"randhash":"{randhash","object":"headends","action":"add","api":20130512,"request":"ECHOST"}
-</code>
+{"request":"NY65256","randhash":"917d96dd432a009e767afbe51ed69fc3","object":"headends","action":"add","api":20130709}
 
 The response from the server:
 
-<code>
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"Added
-headend.","changesRemaining":3,"datetime":"2013-01-17T17:45:01Z"}
-</code>
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"Added Headend.","changesRemaining":254,"datetime":"2013-10-12T02:56:02Z"}
 
 or
 
-<code>
-{"response":"ERROR","code":401,"message":"Exceeded number of headends for this account.","datetime":"2012-12-18T20:16:05Z"}
-</code>
+{"response":"MAX_HEADENDS","code":4101,"serverID":"AWS-micro.1","message":"Exceeded number of headends for this account.","datetime":"2013-10-12T03:00:41Z"}
 
 <h1>delete</h1>
 <h2>headends</h2>
 
 Send:
 
-<code>
-{"randhash":"{randhash}","object":"headends","action":"delete","api":20130512,"request":"ECHOST"}
-</code>
+{"request":"NY65256","randhash":"d91d56004ed2f5ec59daddb366c959ad","object":"headends","action":"delete","api":20130709}
 
 The response from the server:
 
-<code>
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"Deleted
-headend.","changesRemaining":3,"datetime":"2013-01-17T17:45:06Z"}
-</code>
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"Deleted headend.","changesRemaining":254,"datetime":"2013-10-12T03:02:00Z"}
 
 <h2>message</h2>
 
 Send:
 
-<code>
-{"request":["82879dda4f97981b154fb0"],"randhash":"becc0c226b1c261246d4a5871eba7f3c","object":"message","action":"delete","api":20130512}
-</code>
+{"request":["1234567890123456789012"],"randhash":"54981ed7b2edc7fea257536367f1e674","object":"message","action":"delete","api":20130709}
 
 The response from the server:
 
-<code>
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"Deleted message.","datetime":"2013-02-25T05:08:55Z"}
-</code>
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"Deleted message.","datetime":"2013-10-12T03:03:21Z"}
 
 <h1>update</h1>
-<h2>password</h2>
-
-<bf>NOTE</bf>: As of 2013-02-05 this function is temporarily disabled. If you wish to change passwords, you must do it at the Schedules Direct website.
-
-Send:
-
-<code>
-{"request":{"newpassword":"{sha1_hex of new password}"},"randhash":"fed8ac3d1d14cf3b2e8948393c9f0b73","object":"password","action":"update","api":20130512}
-</code>
-
-The response from the server:
-<code>
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"Password updated.","datetime":"2013-01-08T00:10:34Z"}
-</code>
-
-The new password field must be passed as the sha1_hex of the user's password.
-
 <h2>metadata</h2>
 
 The update -> metadata request is used when the provided metadata for a program is incorrect.
@@ -502,20 +469,16 @@ The relevant fields in the request:
 * "current" - what is the current seriesID. If "0", that means that the program _should_ have a seriesID, but doesn't.
 * "suggested" - if set to anything other than "0", that means that the program should be changed to "this" value. If suggested is set to "0", that means that the seriesID as presented is totally wrong, and there is no replacement.
 * "seriesid". What is the thing that needs to be changed? At this time, "seriesid" is the only thing that is being looked at.
-* "source" - what is the source. At this time, "thetvdb" is the only thing being looked at. In the future this may be other things, like URLs.
+* "source" - what is the source. 
 * "comment" - Up to 1024 characters. Text comment to the reviewer in case additional information is required.
 
 Send:
-<code>
-{"request":{"source":"thetvdb","comment":"Please update as soon as possible.","suggested":"71256","current":"0","programID":"EP002930532006","field":"seriesid"},"randhash":"f0bb3abd4145942b76b316c5d654047e","object":"metadata","action":"update","api":20130512}
-</code>
+
+{"request":{"source":"thetvdb","comment":"IGNORE:Test message from tv_grab_na.pl developer grabber v0.23/2013-10-07.","suggested":"71256","current":"0","prog_id":"EP002930532006","field":"seriesid"},"randhash":"1d86140023b6c114df444fc6f19a5b62","object":"metadata","action":"update","api":20130709}
 
 Response from server:
 
-<code>
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"Stored change request.","datetime":"2013-01-08T00:17:01Z"}
-</code>
-
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"Stored change request.","datetime":"2013-10-12T03:08:55Z"}
 
 The following tables will provide additional information about the various responses from the server. As of 2012-12-31 they are being edited and are in a state of flux.
 
