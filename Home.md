@@ -284,14 +284,16 @@ Provides the mapping of channels for a particular headend. Once initial configur
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"lineups","action":"get","api":20130709,"request":["IL57303","ECHOST"]}
+{"request":["IL57303","PC:60030"],"randhash":"7cc6112817b3b82e2d75cc9345b2b555","object":"lineups","action":"get","api":20130709}
+
 </code>
 
 The response from the server:
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"file available at URL.","filename":"2013-10-12T02:26:39Z.headends.json.zip","URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/lineup\/828f7db799a0480444fad02df2ddbca1.zip","datetime":"2013-10-12T02:26:39Z"}
 
-The server sends you a zip file. Each lineup is a separate file in the zip container.
+The server sends you a URL and a suggested filename. Each lineup is a separate file in the zip container.
 
-The file will be named {headendID}.json.zip
+The file will be named {headendID}.json.txt
 
 <h3>Cable</h3>
 The entry will look like:
@@ -314,7 +316,7 @@ The lineup file provides specific information about this particular lineup. The 
 * {devicetypename} -> "map". The correlation of stationID to channel number for this particular device.
 * stationID - metadata about a particular provider. In a cable lineup, the "broadcaster" data is used to provide information about the source, which may not be local. The "language" field indicates the primary language used for programs on this station.
 * "metadata" - Information about each {devicetype}; provides a "last modified" field indicating when the last channel move / add / change was performed to this device.
-* QAM - if available, will provide a mapping of QAM tuning information for cable TV. As of 2013-01-13, WORK IN PROGRESS.
+* QAM - if available, will provide a mapping of QAM tuning information for cable TV.
 
 <h3>Free-to-air satellite lineup</h3>
 
@@ -352,23 +354,18 @@ NOTE: If you are a free-to-air user / developer, and the information in the FTA.
 
 <h3>Antenna / Over-the-air lineup</h3>
 
-Requesting an Over-the-air lineup will result in a file called PC_{postalcode}.json.zip being sent.
+Requesting an Over-the-air lineup will result in a file called PC_{postalcode}.json.txt
 
-{"deviceTypes":["Antenna"],"name":"Antenna","location":"Over-the-air","Antenna":{"map":[{"stationID":19633,"channel":"10.1"},{"stationID":20361,"channel":"32.1"},{"stationID":20452,"channel":"5.1"},{"stationID":20454,"channel":"2.1"},{"stationID":36111,"channel":"11.2"},{"stationID":42635,"channel":"66.1"},{"stationID":45702,"channel":"48"} ... ,{"stationID":74567,"channel":"44.3"}]},
+{"deviceTypes":["Antenna"],"headend":"PC:60030","name":"Antenna","location":"Over-the-air","Antenna":{"map":[{"stationID":33085,"uhfVhf":41},{"stationID":45702,"uhfVhf":48},{"stationID":19633,"uhfVhf":8,"atscMajor":10,"atscMinor":1},{"stationID":
+20361,"uhfVhf":31,"atscMajor":32,"atscMinor":1},{"stationID":20452,"uhfVhf":29,"atscMajor":5,"atscMinor":1},{"stationID":20454,"uhfVhf":12,"atscMajor":2,"atscMinor":1},{"stationID":20455,"uhfVhf":19,"atscMajor":9,"atscMinor":1},{"stationID":20456
+,"uhfVhf":44,"atscMajor":7,"atscMinor":1}
 
-The "map" will correlate a stationID with the channel number; digital ATSC stations will be in "atscMajor.atscMinor" format; an analog station will have only the channel number, as in the {"stationID":45702,"channel":"48"} example.
+The "map" will correlate a stationID with the channel number; digital ATSC stations will be in "atscMajor.atscMinor" format; an analog station will have only the channel number, as in the {"stationID":45702,"uhfVhf":"48"} example.
 
-The file will contain a stationID object:
+The file will contain a stations object:
 
-,"stationID":[{"name":"WMVSDT (WMVS-DT)","callsign":"WMVSDT","affiliate":"PBS Affiliate","broadcaster":{"city":"Milwaukee","state":"WI","zipcode":"53233","country":"United States"},"stationID":19633,"uhfVhf":8,"atscMajor":10,"atscMinor":1}
-
-Which provides frequency information for tuning in the "uhfVhf" field, the ATSC major and minor, and broadcaster metadata.
-
-An analog station will have the following:
-
-{"name":"WMEUCA (WMEU-CA)","callsign":"WMEUCA","affiliate":"Low Power","broadcaster":{"city":"Chicago","state":"IL","zipcode":"60661","country":"United States"},"stationID":45702,"uhfVhf":48,"atscMajor":0,"atscMinor":0}
-
-The atscMajor and Minor being "0" indicate that this is an analog-only station.
+"stations":[{"name":"WOCHCA (WOCH-CA)","callsign":"WOCHCA","affiliate":"Lo
+w Power","broadcaster":{"city":"Chicago","state":"IL","zipcode":"60625","country":"United States"},"language":"English","stationID":33085},{"name":"WMEULP (WMEU-LP)","callsign":"WMEUCA","affiliate":"Low Power","broadcaster":{"city":"Chicago","state":"IL","zipcode":"60661","country":"United States"},"language":"English","stationID":45702},
 
 <h2>schedules</h2>
 
@@ -377,17 +374,20 @@ Provides the schedules for requested station id's for the next two weeks.
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"schedules","action":"get","api":20130512,"request":["10090","21249"]}
+{"request":["45702","20454"],"randhash":"9ffe0a3d837444e2fa34bfb3633c1919","object":"schedules","action":"get","api":20130709}
 </code>
 
-In the above example, the client has requested the schedules for two stationIDs - 10090 and 21249. The server has been tested with thousands of stationIDs in a single request, but you are encouraged to chunk your requests if the client is not able to handle it because of network or CPU/memory considerations.
+In the above example, the client has requested the schedules for two stationIDs - 45702 and 20454. The server has been tested with thousands of stationIDs in a single request, but you are encouraged to chunk your requests if the client is not able to handle it because of network or CPU/memory considerations.
 
-The client should determine the minimum unique number of stationIDs which it needs to request. For example, if a user has an over-the-air lineup and a cable lineup in their account, then there will be an overlap between those two lineups, because most if not all over-the-air stations will be present in the local cable lineup.
+The client should determine the minimum distinct stationIDs which it needs to request. For example, if a user has an over-the-air lineup and a cable lineup in their account, then there will be an overlap between those two lineups, because most if not all over-the-air stations will be present in the local cable lineup.
 
 The response from the server:
 
-The server sends you a zip file. Each schedule is a separate file in the zip container.
-Any zip files received from the server will now include a file called "serverID.txt" indicating which backend server assembled the file.
+{"response":"OK","code":0,"serverID":"AWS-micro.1","message":"file available at URL.","filename":"schedules.json.zip","URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/schedules\/cdaef197e11bcf439942b7cd5700e803.zip","datetime":"2013-10-12T02:40:57Z"}
+
+The server sends you a URL and a suggested filename.
+
+Any zip files received from the server include a file called "serverID.txt" indicating which backend server assembled the file.
 
 A schedule file will be named sched_{stationID}.json.txt
 
@@ -397,10 +397,7 @@ Requesting a stationID which is not in any of the user's configured headends wil
 
 A valid schedule file will look like:
 
-{"programID":"EP000044440691","md5":"orJ/LbyODX/+HOuKNAQ4YQ","airDateTime":"2013-01-19T11:30:00Z","duration":1800,"cc":true,"stereo":true,"tvRating":"
-TVG","netSyndicationSource":"SYND","netSyndicationType":"Off Network"},{"programID":"EP016306630015","md5":"AH0tyG/GCz+5m30pTmCrag","airDateTime":"2013-01-19T12:00:00Z"
-,"duration":7200,"cc":true,"stereo":true,"netSyndicationSource":"CBS","netSyndicationType":"Broadcast Network"},{"programID":"SH016033340000","md5":"7U02L4FaGxuMC8/rj/B
-g8w","airDateTime":"2013-01-19T14:00:00Z","duration":3600,"new":true}
+{"stationID":"20454","programs":[{"programID":"EP009311820146","md5":"WVNqiV3eNSRCfSRBjKsirg","airDateTime":"2013-10-11T00:00:00Z","duration":1860,"cc":true,"stereo":true,"hasSexRating":true,"hasLanguageRating":true,"hasDialogRating":true,"hdtv":true,"new":true,"tvRating":"TVPG","dolby":"DD5.1","netSyndicationSource":"CBS","netSyndicationType":"Broadcast Network"},{"programID":"EP017398410002","md5":"b7n9cbtlLxkOV7k8JN3ERg","airDateTime":"2013-10-11T00:31:00Z","duration":1800,"cc":true,"stereo":true,"hasLanguageRating":true,"hdtv":true,"new":true,"tvRating":"TVPG","dolby":"DD5.1","netSyndicationSource":"CBS","netSyndicationType":"Broadcast Network"},{"programID":"EP017398270002","md5":"8BxDKayFn6WGP9EclMBHKQ","airDateTime":"2013-10-11T01:01:00Z","duration":1800,"cc":true,"stereo":true,"hasDialogRating":true,"hdtv":true,"new":true,"tvRating":"TVPG","dolby":"DD5.1","netSyndicationSource":"CBS","netSyndicationType":"Broadcast Network"}
 
 The client should parse the schedule file for each stationID in the .zip file and determine which programs need to be downloaded. If the client has already cached a programID from a previous download and the MD5 of the local programID is the same as what is on the server, then the client does not need to re-download the program.
 
@@ -415,7 +412,7 @@ Once the client has downloaded the schedule and determined which programs it nee
 Send:
 
 <code>
-{"randhash":"{randhash}","object":"programs","action":"get","api":20130512,"request":["EP000000060008","EP000000060015", etc]}
+{"request":["EP009311820146","SH015736490000"],"randhash":"ecdb4479661e681ab3e359469f7f4269","object":"programs","action":"get","api":20130709}
 </code>
 
 NOTE: The server has been tested with over 30,000 programID requests as a single transaction. This may overload the client, so you are encouraged to chunk your requests if necessary.
@@ -424,42 +421,19 @@ The client should only request the minimum number of programs required. A progra
 
 The response from the server:
 
-The server sends you a zip file. Each program id is a separate file in the zip container.
-Any zip files received from the server will now include a file called "serverID.txt" indicating which backend server assembled the file.
+The server sends you a URL and a suggested filename.
 
-Each individual file will be named {programID}.json.txt
+Each individual file in the .zip will be named {programID}.json.txt
 
 The file will contain information like this:
 
-{"castAndCrew":["Actor:Gorden Kaye","Actor:Carmen Silvera","Actor:Rose Hill","Actor:Vicki Michelle","Actor:Kirsten Cooke"],"seriesDescription":"A cafe owner attempts to repatriate escapees during World War II.","titles":{"title40":"'Allo 'Allo!","title120":"'Allo 'Allo!","title10":"'Allo!","title20":"'Allo 'Allo!","title70":"'Allo 'Allo!"},"genres":["Sitcom"],"originalAirDate":"1987-12-05","descriptions":{"description60":"Von Klink arrests Flick; the men hide batteries in sausages.","descriptionLanguage":"English","alternateDescription255":"Flick is placed under arrest; everyone searches for missing submarine batteries.","alternateDescription100":"Flick is placed under arrest; everyone searches for missing submarine batteries.","description100":"Flick is placed under arrest; everyone searches for missing submarine batteries.","description255":"Flick is placed under arrest; everyone searches for missing submarine batteries.","description40":"Batteries in sausages."},"showType":"Series","metadata":[{"dataSource":"thetvdb","episode":"5","seriesID":"73940","season":"4"}],"programID":"EP000000060020","syndicatedEpisodeNumber":"405","alternateSyndicatedEpisodeNumber":"27","sourceType":"Syndicated","colorCode":"Color","md5":"b+dPVPEDsECNil0kXrCzaA","episodeTitle150":"The Sausages in the Trousers"}
+{"programID":"EP009311820146","md5":"WVNqiV3eNSRCfSRBjKsirg","descriptionLanguage":"English","colorCode":"Color","sourceType":"Syndicated","showType":"Series","episodeTitle150":"The Raiders Minimization","originalAirDate":"2013-10-10","castAndCrew":["Actor:Johnny Galecki","Actor:Jim Parsons","Actor:Kaley Cuoco","Actor:Simon Helberg","Actor:Kunal Nayyar","Actor:Mayim Bialik","Actor:Melissa Rauch","Guest Star:Christine Baranski","Guest Star:Kevin Sussman","Executive Producer:Chuck Lorre","Executive Producer:Bill Prady","Executive Producer:Steven Molaro","Writer:Chuck Lorre","Writer:Jim Reynolds","Writer:Tara Hernandez","Writer:Steven Molaro","Writer:Maria Ferrari","Director:Mark Cendrowski"],"genres":["Sitcom"],"titles":{"title120":"The Big Bang Theory","title10":"Big Bang"},"descriptions":{"description255":"Sheldon wants revenge after Amy ruins one of his favorite films; Leonard finds a way to get Penny to do anything; Stuart and Raj make online dating profiles.","description100":"Sheldon wants revenge after Amy ruins one of his favorite films.","description60":"Sheldon wants revenge after Amy ruins a movie.","description40":"Sheldon wants revenge against Amy.","alternateDescription100":"Sheldon wants revenge after Amy ruins one of his favorite films.","seriesDescription":"A free-spirited beauty moves in next door to two physicists."},"metadata":[{"Tribune":{"season":"7","episode":"4","seriesid":"185554"}}]}
 
 Note that a program object does not contain information such as "HDTV" - that is contained in the schedule object, because the same program may be shown in high definition on one particular stationID, but transcoded by the provider into standard definition on another stationID.
 
 Any field names which contain a number indicate the max length of that field and may be used by the client to truncate various fields when being displayed on devices with limited screen space.
 
 The "metadata" field is used as an alternate data source to the "syndicatedEpisodeNumber" and "alternateSyndicatedEpisodeNumber" fields in the data. Those values are provided by the production company for the program, and may or may not correlate to typical season / episode values which most users are accustomed to.
-
-NOTE: As of 2013-02-21, the metadata field will be removed in the next API; clients will need to run the "get"->"metadata" function to download metadata.
-
-NOTE: As of API 20130709, the "get"->"metadata" function will be deprecated; metadata will be located within the program object.
-
-<h2>metadata</h2>
-
-Send:
-{"randhash":"60610a5d8d41de88450a4196a0f7b9dd","object":"metadata","action":"get","api":20130512}
-
-The response from the server:
-
-{"response":"OK","code":200,"serverID":"AWS-micro.1","message":"file available at URL.","filename":"1361807245.metadata.json.txt.zip","URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/8f09d0c474199449ca2397fdb30b0d5c.zip","datetime":"2013-02-25T16:23:07Z"}
-
-The client should follow the URL link to the file and save it locally with the suggested filename.
-
-Each program id that has metadata on the Schedules Direct server will be included in the file. The metadata file is generated once per day, and the time that the metadata file was generated is located in the status object.
-
-The .zip file will contain a metadata file; inside the file will be entries that look like this:
-
-{"programID":"EP000000060001","data":[{"season":"1","episode":"1","datasource":"thetvdb"}]}
-{"programID":"EP000000060007","data":[{"season":"3","episode":"1","datasource":"thetvdb"}]}
 
 <h1>add</h1>
 <h2>headends</h2>
