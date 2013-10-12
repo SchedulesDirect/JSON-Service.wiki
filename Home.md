@@ -248,11 +248,10 @@ The status response contains the following information:
 <h2>headends</h2>
 Send:
 
-<code>
 {"randhash":"2c7b081e291651dac615cd38df6eca40","request":{"country":"US","postalcode":"PC:11358"},"object":"headends","action":"get","api":20130709}
-</code>
 
 The response from the server:
+
 
 {"response":"OK","code":0,"serverID":"AWS-micro.1","datetime":"2013-10-09T04:50:50Z","data":[{"headend":"FTA","name":"Free-to-air satellite","location":"Global"},{"headend":"4DTV","name":"4DTV","location":"USA"},{"headend":"AFN","name":"AFN Satellite","location":"USA"},{"headend":"C-BAND","name":"C-Band","location":"USA"},{"headend":"DITV","name":"DIRECTV","location":"USA"},{"headend":"ECHOST","name":"Dish Network","location":"USA"},{"headend":"FAVE","name":"FAVE","location":"USA"},{"headend":"GLOBCST","name":"Globecast World TV","location":"USA"},{"headend":"GLOBETV","name":"MyGlobeTV","location":"USA"},{"headend":"SKYANGL","name":"Sky Angel Faith TV","location":"USA"},{"headend":"RELAYTV","name":"RELAYTV","location":"USA"},{"headend":"DISH501","name":"DISH New York","location":"New York"},{"headend":"DITV501","name":"DIRECTV New York","location":"New York"},{"headend":"NY54362","name":"Time Warner Cable","location":"Brooklyn"},{"headend":"NY55858","name":"Time Warner Cable","location":"Jamaica"},{"headend":"NY65256","name":"Verizon Fios New York Plus","location":"New York"},{"headend":"NY67791","name":"Verizon Fios Queens","location":"Fresh Meadows"},{"headend":"PC:11358","name":"Antenna","location":"Over-the-air"}]}
 
@@ -269,9 +268,7 @@ To get back a list of headends the user has in their account:
 
 Send:
 
-<code>
 {"randhash":"a5fb4a13a5ff429f9c59530be5feb883","request":{"country":"ZZ","postalcode":"Subscribed"},"object":"headends","action":"get","api":20130709}
-</code>
 
 The response from the server:
 
@@ -283,10 +280,7 @@ Provides the mapping of channels for a particular headend. Once initial configur
 
 Send:
 
-<code>
 {"request":["IL57303","PC:60030"],"randhash":"7cc6112817b3b82e2d75cc9345b2b555","object":"lineups","action":"get","api":20130709}
-
-</code>
 
 The response from the server:
 {"response":"OK","code":0,"serverID":"AWS-micro.1","message":"file available at URL.","filename":"2013-10-12T02:26:39Z.headends.json.zip","URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/lineup\/828f7db799a0480444fad02df2ddbca1.zip","datetime":"2013-10-12T02:26:39Z"}
@@ -373,9 +367,7 @@ Provides the schedules for requested station id's for the next two weeks.
 
 Send:
 
-<code>
 {"request":["45702","20454"],"randhash":"9ffe0a3d837444e2fa34bfb3633c1919","object":"schedules","action":"get","api":20130709}
-</code>
 
 In the above example, the client has requested the schedules for two stationIDs - 45702 and 20454. The server has been tested with thousands of stationIDs in a single request, but you are encouraged to chunk your requests if the client is not able to handle it because of network or CPU/memory considerations.
 
@@ -411,9 +403,7 @@ Once the client has downloaded the schedule and determined which programs it nee
 
 Send:
 
-<code>
 {"request":["EP009311820146","SH015736490000"],"randhash":"ecdb4479661e681ab3e359469f7f4269","object":"programs","action":"get","api":20130709}
-</code>
 
 NOTE: The server has been tested with over 30,000 programID requests as a single transaction. This may overload the client, so you are encouraged to chunk your requests if necessary.
 
