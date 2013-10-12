@@ -226,11 +226,10 @@ The system may respond to a request and send back an error code.
 
 Send:
 
-<code>
 {"randhash":"f43948ea193d3b3bad987d9443da4441","object":"status","action":"get","api":20130709}
-</code>
 
 The response from the server:
+
 {"account":{"expires":"2014-06-28T05:16:29Z","messages":[{"msgID":"1234567890123456789012","date":"2013-02-21T20:42:09Z","message":"This is a test of the message function."},{"msgID":"LaoGCi\/4flLETLtEiPw34w","date":"2013-05-17T16:00:02Z","message":"NOTE: Your headend (IL57303) has been deleted. Please reconfigure your account."}],"maxHeadends":9999,"nextSuggestedConnectTime":"2013-10-10T07:19:35Z"},"headend":[{"ID":"IL57303","modified":"2013-10-09T03:45:30Z"},{"ID":"PC:60030","modified":"2013-10-09T04:15:26Z"}],"lastDataUpdate":"2013-10-08T15:22:47Z","notifications":[],"systemStatus":[{"date":"2012-12-17T16:24:47Z","status":"Online","details":"All servers running normally."}],"response":"OK","code":0,"serverID":"AWS-micro.1"}
 
 The status response contains the following information:
