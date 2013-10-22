@@ -518,6 +518,7 @@ The following tables will provide additional information about the various respo
 	<td>The lineup URL for this device will not have changed since this date; caching possibility</td>
 </tr>
 </table>
+
 <h1>Lineup</h1>
 
 Retrieving a lineup will provide a file which contains the following objects:
