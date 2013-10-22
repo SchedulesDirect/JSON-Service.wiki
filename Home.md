@@ -197,7 +197,7 @@ The system may respond to a request and send back an error code.
   <tr class="tg-even">
     <td>ACCOUNT_LOCKOUT</td>
     <td>4004</td>
-    <td>To many failed attempts to login</td>
+    <td>Too many failed attempts to login</td>
   </tr>
   <tr>
     <td>MAX_HEADEND_CHANGES_REACHED</td>
