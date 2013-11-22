@@ -479,29 +479,6 @@ Response from server:
 
 {"response":"OK","code":0,"serverID":"AWS-micro.1","message":"Stored change request.","datetime":"2013-10-12T03:08:55Z"}
 
-The following tables will provide additional information about the various responses from the server. As of 2012-12-31 they are being edited and are in a state of flux.
-
-<table><tr><th>Field Name</th><th>Optional</th><th>Description</th><th>Notes</th></tr>
-<tr>
-	<td>Location</td>
-	<td>N</td>
-	<td>The headend's geographical location</td>
-	<td>&nbsp;</td>
-</tr>
-<tr>
-	<td>Name</td>
-	<td>N</td>
-	<td>The headend's name</td>
-	<td>&nbsp;</td>
-</tr>
-<tr>
-	<td>headend</td>
-	<td>N</td>
-	<td>The unique id for the headend</td>
-	<td>&nbsp;</td>
-</tr>
-</table>
-
 <h1>Lineup</h1>
 
 Retrieving a lineup will provide a file which contains the following objects:
