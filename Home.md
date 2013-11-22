@@ -502,22 +502,6 @@ The following tables will provide additional information about the various respo
 	<td>&nbsp;</td>
 </tr>
 </table>
-<h1>Metadata</h1>
-<h4>This data is obtained via URL: <code>get/lineup/&lt;id&gt;</code>; response is GZIP encoded!</h4>
-<table><tr><th>Field Name</th><th>Optional</th><th>Description</th><th>Notes</th></tr>
-<tr>
-	<td>device</td>
-	<td>N</td>
-	<td>The name/id of a specific device of a headend</td>
-	<td>The value here is contained in the DeviceTypes array of a lineup</td>
-</tr>
-<tr>
-	<td>modified</td>
-	<td>N</td>
-	<td>The date this device was last modified upstream</td>
-	<td>The lineup URL for this device will not have changed since this date; caching possibility</td>
-</tr>
-</table>
 
 <h1>Lineup</h1>
 
@@ -559,7 +543,6 @@ Example:
 "QAM":{"map":[{"virtualChannel":"NULL","channel":"950","qamType":"QAM256","qamFreq":103750000,"qamProgram":201,"stationID":0}
 
 NOTE: Not all lineups will have a QAM object.
-NOTE: As of 2013-01-15, QAM is still being revised to include the fields which are currently shown as "0".
 
 <table><tr><th>Field Name</th><th>Optional</th><th>Description</th><th>Notes</th></tr>
 <tr>
@@ -700,19 +683,19 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 
 <table><tr><th>Field Name</th><th>Optional</th><th>Description</th><th>Notes</th></tr>
 <tr>
-	<td>3d</td>
+	<td>is3d</td>
 	<td>N</td>
 	<td>Is this airing in 3D?</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>air_datetime</td>
+	<td>airDateTime</td>
 	<td>N</td>
 	<td>ISO-8601 formatted GMT start time and date.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>cable_in_the_classroom</td>
+	<td>CableInTheClassroom</td>
 	<td>N</td>
 	<td>Is this airing available on CitC?</td>
 	<td>&nbsp;</td>
@@ -724,13 +707,7 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>datatype</td>
-	<td>N</td>
-	<td>Type of object; always 'schedule'</td>
-	<td>&nbsp;</td>
-</tr>
-<tr>
-	<td>dialog_rating</td>
+	<td>hasDialogRating</td>
 	<td>N</td>
 	<td>Does this airing contain strong dialog?</td>
 	<td>&nbsp;</td>
@@ -747,7 +724,7 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>Is the program dubbed?</td>
 	<td>&nbsp;</td>
 </tr><tr>
-	<td>dubbed_language</td>
+	<td>dubbedLanguage</td>
 	<td>N</td>
 	<td>&nbsp;</td>
 	<td>Example: "Spanish"</td>
@@ -777,9 +754,9 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td></td>
 </tr>
 <tr>
-	<td>fv_rating</td>
+	<td>hasFantasyViolenceRating</td>
 	<td>N</td>
-	<td>Does this airing contain fantasy violence?</td>
+	<td>Does this airing contain fantasy violence? FCC "FV" rating when program is TV-Y7.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
@@ -789,19 +766,19 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>joined_in_progress</td>
+	<td>JoinedInProgress</td>
 	<td>N</td>
 	<td>Was this airing joined in progress?</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>lang_rating</td>
+	<td>hasLanguageRating</td>
 	<td>N</td>
-	<td>Does this airing contain suggestive language?</td>
+	<td>Does this airing contain suggestive language? FCC "L" tag.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>left_in_progress</td>
+	<td>leftInProgress</td>
 	<td>N</td>
 	<td>Will this airing be left in progress?</td>
 	<td>&nbsp;</td>
@@ -813,19 +790,19 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>live_tape_delay</td>
+	<td>liveTapeDelay</td>
 	<td>N</td>
 	<td>Is this airing live or on a tape delay?</td>
 	<td>Empty string for none or one of 'Live|Tape|Delay'</td>
 </tr>
 <tr>
-	<td>net_syn_source</td>
+	<td>netSyndicationSource</td>
 	<td>N</td>
 	<td>Originating Source</td>
 	<td>Example: FOX</td>
 </tr>
 <tr>
-	<td>net_syn_type</td>
+	<td>netSyndicationType</td>
 	<td>N</td>
 	<td>Broadcast Network, First Run Syndication, Off Network</td>
 	<td>&nbsp;</td>
@@ -837,25 +814,25 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>num_parts</td>
+	<td>numberOfParts</td>
 	<td>N</td>
 	<td>Total number of parts; currently encoded as string</td>
 	<td>Will be 0 if not necessary for any given airing</td>
 </tr>
 <tr>
-	<td>part_num</td>
+	<td>partNumber</td>
 	<td>N</td>
 	<td>Which part number is this? encoded as a string</td>
 	<td>Will be 0 if not necessary for any given airing</td>
 </tr>
 <tr>
-	<td>premiere_finale</td>
+	<td>isPremiereOrFinale</td>
 	<td>N</td>
 	<td>Is this airing a premiere or finale?</td>
 	<td>Empty string if neither else one of Premiere|Season Premiere|Season Finale|Series Premiere|Series Finale</td>
 </tr>
 <tr>
-	<td>prog_id</td>
+	<td>programID</td>
 	<td>N</td>
 	<td>Unique id to obtain program object for this airing</td>
 	<td>EP*, SP*, SH*, MV*</td>
@@ -867,15 +844,15 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>Only present if there is SAP available</td>
 </tr>
 <tr>
-	<td>sap_language</td>
+	<td>sapLanguage</td>
 	<td>Y</td>
 	<td>Which alternate language is available?</td>
 	<td>Example: "Spanish"</td>
 </tr>
 <tr>
-	<td>sex_rating</td>
+	<td>hasSexRating</td>
 	<td>N</td>
-	<td>Does airing contain sexually suggestive content?</td>
+	<td>Does airing contain sexually suggestive content? FCC "S" tag.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
@@ -885,7 +862,7 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>subject_to_blackout</td>
+	<td>subjectToBlackout</td>
 	<td>N</td>
 	<td>Is this airing subject to blackout?</td>
 	<td>&nbsp;</td>
@@ -897,33 +874,35 @@ Fields are only included if they are relevant. Any fields not in the resulting f
 	<td>Not always present</td>
 </tr>
 <tr>
-	<td>subtitled_language</td>
+	<td>subtitleLanguage</td>
 	<td>Y</td>
 	<td>What language are the subtitles in?</td>
 	<td>Example: "English"</td>
 </tr>
 <tr>
-	<td>time_approximate</td>
+	<td>timeApproximate</td>
 	<td>N</td>
 	<td>Is the duration approximate?</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>tv_rating</td>
+	<td>tvRating</td>
 	<td>N</td>
 	<td>TV rating for this airing</td>
 	<td>TVY, TVY7, TVG, TVPG, TV14, TVMA</td>
 </tr>
 <tr>
-	<td>violence_rating</td>
+	<td>hasViolenceRating</td>
 	<td>N</td>
-	<td>Does this airing contain violence?</td>
+	<td>Does this airing contain violence? FCC "V" tag.</td>
 	<td>&nbsp;</td>
 </tr>
 </table>
 <h1>Program</h1>
 
 Any fields not present in the resulting data should be assumed to be boolean "false" or not applicable.
+
+Program JSON data:
 
 <table><tr><th>Field Name</th><th>Optional</th><th>Description</th><th>Notes</th></tr>
 <tr>
@@ -933,61 +912,61 @@ Any fields not present in the resulting data should be assumed to be boolean "fa
 	<td>"Adult Situations", "Brief Nudity"</td>
 </tr>
 <tr>
-	<td>alt_syn_epi_num</td>
+	<td>alternateSyndicatedEpisodeNumber</td>
 	<td>N</td>
 	<td>Alternate syndicated episode number</td>
 	<td>Sometimes it is a production code, or some other internal code designated by the provider. Use the "metadata" array for true season / episode information.</td>
 </tr>
 <tr>
-	<td>alt_title</td>
+	<td>alternateTitle</td>
 	<td>N</td>
 	<td>Alternate title</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>cast_and_crew</td>
+	<td>castAndCrew</td>
 	<td>Y</td>
 	<td>Array of cast &amp; crew members for this program</td>
 	<td>Only present when there is data available</td>
 </tr>
 <tr>
-	<td>color_code</td>
+	<td>colorCode</td>
 	<td>N</td>
 	<td>Color code for this program</td>
 	<td>B&W, Color, Colorized, Color and B&W</td>
 </tr>
 <tr>
-	<td>datatype</td>
+	<td>descriptions</td>
 	<td>N</td>
-	<td>The type of this object; always 'program'</td>
+	<td>An array of descriptions.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>descr</td>
+	<td>description255</td>
 	<td>N</td>
 	<td>The program's full description</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>descr_[70/40/20/10]</td>
+	<td>description[100/60/40]</td>
 	<td>N</td>
 	<td>Shorter forms of the description.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>descr_lang_id</td>
+	<td>descriptionLanguage</td>
 	<td>N</td>
 	<td>The language used in the description texts</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>epi_title</td>
+	<td>episodeTitle150</td>
 	<td>N</td>
 	<td>aka the subtitle of the episode.</td>
 	<td>May contain team vs. team information for sport events.</td>
 </tr>
 <tr>
-	<td>game_datetime</td>
+	<td>gameDateTime</td>
 	<td>Y</td>
 	<td>ISO 8601 formatted original game date and time as reported by the league / station (in GMT).</td>
 	<td>"2012-10-13T01:00:00Z". Only present for SP* events.</td>
@@ -1005,7 +984,7 @@ Any fields not present in the resulting data should be assumed to be boolean "fa
 	<td>"Christmas", "Can. Thanksgiving"</td>
 </tr>
 <tr>
-	<td>made_for_tv</td>
+	<td>madeForTV</td>
 	<td>N</td>
 	<td>Is this a made for tv movie?</td>
 	<td></td>
@@ -1020,7 +999,7 @@ Any fields not present in the resulting data should be assumed to be boolean "fa
 	<td>metadata</td>
 	<td>Y</td>
 	<td>An array of values which specify metadata about this program.</td>
-	<td>[{"seriesid":"73940","episode":"1","datasource":"thetvdb","season":"3"},{"url":"http://en.wikipedia.org/wiki/%27Allo_%27Allo!_(series_2)","datasource":"wikipedia"}]<br \><br \>See table below for additional information.</td>
+	<td>"metadata":[{"Tribune":{"season":"7","episode":"5","seriesid":"324748"}}]<br \><br \>See table below for additional information.</td>
 </tr>
 
 <tr>
@@ -1030,81 +1009,75 @@ Any fields not present in the resulting data should be assumed to be boolean "fa
 	<td>&nbsp;</td>
 </tr>
 <tr>
-	<td>mpaa_rating</td>
+	<td>movie</td>
 	<td>Y</td>
-	<td>The MPAA rating for this program</td>
-	<td>Only present for movie type programs (MV*)</td>
+	<td>An array of values which specifies information about the movie.</td>
+	<td>Fields: mpaaRating, runTime, starRating, origStudio, origCountry, year, duration (in seconds).</td>
 </tr>
 <tr>
-	<td>orig_air_date</td>
+	<td>originalAirDate</td>
 	<td>N</td>
 	<td>The original air date for this program</td>
 	<td>Always present but is 0000-00-00 if not available/applicable; use this for "new" determination typically</td>
 </tr>
 <tr>
-	<td>orig_country</td>
-	<td>N</td>
-	<td>The program's country of origin</td>
-	<td>&nbsp;</td>
-</tr>
-<tr>
-	<td>orig_studio</td>
-	<td>Y</td>
-	<td>The program's originating studio</td>
-	<td>For MV* only??</td>
-</tr>
-<tr>
-	<td>prog_id</td>
+	<td>programID</td>
 	<td>N</td>
 	<td>The unique id</td>
 	<td>Use this to map programs with schedule objects, etc.</td>
 </tr>
 <tr>
-	<td>run_time</td>
+	<td>runTime</td>
 	<td>Y</td>
 	<td>Runtime; hh:mm:ss</td>
 	<td>Only present for MV* objects; a movie's run time may be different than its duration due to commercials.</td>
 </tr>
 <tr>
-	<td>series_description</td>
+	<td>seriesDescription</td>
 	<td>Y</td>
-	<td>The generic description for the series.</td>
+	<td>The generic description for the series. Found in the "descriptions" array.</td>
 	<td>"Homer and Marge Simpson raise Bart, Lisa and baby Maggie."</td>
 </tr>
 <tr>
-	<td>show_type</td>
+	<td>showType</td>
 	<td>N</td>
 	<td>Type of show</td>
 	<td>Series, Paid Programming, Serial, Special, Miniseries</td>
 </tr>
 <tr>
-	<td>source_type</td>
+	<td>sourceType</td>
 	<td>N</td>
 	<td>Source type</td>
 	<td>Block, Local, Network, Syndicated</td>
 </tr>
 <tr>
-	<td>star_rating</td>
+	<td>starRating</td>
 	<td>Y</td>
 	<td>Star rating of a movie</td>
 	<td>Only present for MV*; empty-0 stars/not available, "*", "*+", "**", "**+", "***", "***+", "****"</td>
 </tr>
 <tr>
-	<td>syn_epi_num</td>
+	<td>syndicatedEpisodeNumber</td>
 	<td>N</td>
 	<td>Episode number</td>
 	<td>Sometimes it is a production code, or some other internal code designated by the provider. Use the "metadata" array for true season / episode information.</td>
 </tr>
 <tr>
-	<td>title</td>
+	<td>titles</td>
 	<td>N</td>
-	<td>Program's full title</td>
+	<td>An array containing titles.</td>
+	<td>&nbsp;</td>
+</tr>
+<tr>
+	<td>title120</td>
+	<td>N</td>
+	<td>Program's full title. Located in "titles" array.</td>
 	<td>&nbsp;</td>
 </tr>
 <tr>
 	<td>title_[70/40/20/10]</td>
 	<td>N</td>
-	<td>Shorter versions of the program's title.</td>
+	<td>Shorter versions of the program's title. Located in "titles" array.</td>
 	<td>&nbsp;</td>
 </tr>
 
