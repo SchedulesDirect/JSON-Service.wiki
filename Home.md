@@ -296,10 +296,9 @@ The entry will look like:
 ,{"stationID":58912,"channel":"962"},{"stationID":58911,"channel":"963"}]},"Analog":{"map":[{"stationID":11299,
 "channel":"002"},{"stationID":11848,"channel":"004"},{"stationID":11670,"channel":"005"}
 ...
-},{"stationID":16715,"channel":"099"}]},"stationID":[{"name":"AMC","callsign":"AMC","affiliate":"Satellite","broadcaster":{"city":"Jericho","state":"NY","zipcode":"1
-1753","country":"United States"},"language":"English","stationID":10021},{"name":"A & E Network","callsign":"AETV","affiliate":"Satellite","broadcaster":{"city":"New York","state":"NY","zipcode":"10017","country":"United States"},"language":"English","stationID":10035}
+},{"stationID":16715,"channel":"099"}]},"stationID":62338},{"name":"Jobs by Monster On Demand","callsign":"JOBMNDM","affiliate":"Cablecast","broadcaster":{"city":"Unknown","state":"","zipcode":"00000","country":"Unknown"},"language":"English","stationID":66484},{"name":"Oxygen","callsign":"OXYGEN","affiliate":"Satellite","broadcaster":{"city":"New York","state":"NY","zipcode":"10011","country":"United States","logo":{"URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/images\/f84536a1d1203872e02e53279d89245b.png","md5":"BGF9s00ICf0rLH8pYt7IEg","modified":"2013-11-05T17:49:23Z","dimension":"180x135"}},"language":"English","stationID":21484},{"name":"ReelzChannel","callsign":"REELZ","affiliate":"Satellite","broadcaster":{"city":"Albuquerque","state":"NM","zipcode":"87106","country":"United States","logo":{"URL":"https:\/\/s3.amazonaws.com\/schedulesdirect\/images\/12c56ff0a6aef4e5ba45b69c9a1dafd7.png","md5":"EE+LH4vO84TP7XxnUKmVkA","modified":"2013-11-05T17:48:58Z","dimension":"180x135"}},"language":"English","stationID":52199}
 ...
-,{"name":"beIN Sport En Espanol","callsign":"BEIN2","affiliate":"Satellite","broadcaster":{"city":"Unknown","state":"","zipcode":"00000","country":"Unknown"},"language":"Spanish","stationID":76943}],"metadata":[{"device":"X","modified":"2012-12-11T22:46:03Z"},{"device":"Analog","modified":"2012-12-11T22:02:21Z"}],"QAM":{"map":[{"virtualChannel":"NULL","channel":"950","qamType":"QAM256","qamFreq":103750000,"qamProgram":201,"stationID":0},{"virtualChannel":"NULL","channel":"951","qamType":"QAM256","qamFreq":103750000,"qamProgram":202,"stationID":0}
+,{"name":"beIN Sport En Espanol","callsign":"BEIN2","affiliate":"Satellite","broadcaster":{"city":"Unknown","state":"","zipcode":"00000","country":"Unknown"},"language":"Spanish","stationID":76943}],"metadata":[{"device":"X","modified":"2013-11-07T15:36:33Z","transport":"Cable"}]
 
 The lineup file provides specific information about this particular lineup. The major categories are:
 
@@ -307,7 +306,7 @@ The lineup file provides specific information about this particular lineup. The 
 * "location" - the geolocation of the headend as defined by the provider.
 * "devicetypes" - On this headend, what kinds of devices are present? For a cable lineup, "Analog" is any signals which can be received without a set-top-box. "X" is the standard digital cable lineup. If a provider is transitioning from one channel lineup to another, there may be others, such as "L", "R", "D", etc. Each of these are typically used as a "Rebuild" lineup; the provider often can not "flash cut" all subscribers at once, so a phased approach is typically used.
 * {devicetypename} -> "map". The correlation of stationID to channel number for this particular device.
-* stationID - metadata about a particular provider. In a cable lineup, the "broadcaster" data is used to provide information about the source, which may not be local. The "language" field indicates the primary language used for programs on this station.
+* stationID - metadata about a particular provider. In a cable lineup, the "broadcaster" data is used to provide information about the source, which may not be local. The "language" field indicates the primary language used for programs on this station. If there's a station logo available, there will be a "logo" array with details.
 * "metadata" - Information about each {devicetype}; provides a "last modified" field indicating when the last channel move / add / change was performed to this device.
 * QAM - if available, will provide a mapping of QAM tuning information for cable TV.
 
