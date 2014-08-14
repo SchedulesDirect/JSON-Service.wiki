@@ -2,4 +2,4 @@
 
 [Headends vs. Lineups](https://github.com/SchedulesDirect/JSON-Service/wiki/Headend-vs.-Lineup)
 
-Second
+[Obtaining a token](https://github.com/SchedulesDirect/JSON-Service/wiki/Obtain-a-token)
