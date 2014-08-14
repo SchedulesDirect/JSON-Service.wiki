@@ -1,5 +1,3 @@
-# Headend vs. Lineup
-
 A headend may contain multiple lineups, and a lineup is a specific mapping of channels and stationIDs.
 
 You may have an analog lineup, meaning the channels that you can tune using an analog tuner. In a cable lineup, this would be channels "2" through "125". In the data, these are typically called "DEFAULT".
