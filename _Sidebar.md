@@ -1,5 +1,3 @@
 [Preface](https://github.com/SchedulesDirect/JSON-Service/wiki/API-20140530#preface)
-
-First
-
+[Headends vs. Lineups](https://github.com/SchedulesDirect/JSON-Service/wiki/Headend-vs.-Lineup)
 Second
