@@ -1,1 +1,1 @@
-[Home](https://github.com/SchedulesDirect/JSON-Service/wiki)
+[Home](https://github.com/SchedulesDirect/JSON-Service/wiki/API-20140530)
