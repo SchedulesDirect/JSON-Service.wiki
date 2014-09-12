@@ -124,9 +124,7 @@ secrets of auto-repair."
         "description1000": [
             {
                 "descriptionLanguage": "en",
-                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic 
-shares secrets of auto-repair; exaggerating the benefits of cosmetics; Oscar Pistorius\" 
-ex-girlfriend, Samantha Taylor; a barista talks about dealing with difficult customers."
+                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares secrets of auto-repair; exaggerating the benefits of cosmetics; Oscar Pistorius\" ex-girlfriend, Samantha Taylor; a barista talks about dealing with difficult customers."
             }
         ]
     },
@@ -189,12 +187,7 @@ must fly bombers."
         "description1000": [
             {
                 "descriptionLanguage": "en",
-                "description": "Saga of the US Air Force special bomber unit during the 
-Cold War era. A professional baseball player is recalled to military service because of 
-the expert flying skills he acquired during World War II. Although the athlete and his 
-wife are both reluctant to give up civilian life, both come to realize the importance 
-of the defense mission. The film features spectacular aerial footage of 
-big bombers on maneuvers."
+                "description": "Saga of the US Air Force special bomber unit during the Cold War era. A professional baseball player is recalled to military service because of the expert flying skills he acquired during World War II. Although the athlete and his wife are both reluctant to give up civilian life, both come to realize the importance of the defense mission. The film features spectacular aerial footage of big bombers on maneuvers."
             }
         ]
     },
