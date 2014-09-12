@@ -98,3 +98,67 @@ hasImageArtwork: boolean indicating that there are images available for this pro
 ***
 
 md5: md5 hash value of the JSON. Mandatory.
+
+# Example of a program response
+
+## A standard "Episode"
+```
+{
+    "programID": "EP000000211626",
+    "titles": [
+        {
+            "title120": "20/20"
+        }
+    ],
+    "eventDetails": {
+        "subType": "Series"
+    },
+    "descriptions": {
+        "description100": [
+            {
+                "descriptionLanguage": "en",
+                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares secrets of auto-repair."
+            }
+        ],
+        "description1000": [
+            {
+                "descriptionLanguage": "en",
+                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares secrets of auto-repair; exaggerating the benefits of cosmetics; Oscar Pistorius\" ex-girlfriend, Samantha Taylor; a barista talks about dealing with difficult customers."
+            }
+        ]
+    },
+    "originalAirDate": "2014-09-12",
+    "genres": [
+        "Newsmagazine"
+    ],
+    "episodeTitle150": "True Confessions",
+    "cast": [
+        {
+            "personId": "68086",
+            "nameId": "68086",
+            "name": "Elizabeth Vargas",
+            "role": "Anchor",
+            "billingOrder": "01"
+        },
+        {
+            "personId": "107069",
+            "nameId": "107069",
+            "name": "David Muir",
+            "role": "Anchor",
+            "billingOrder": "02"
+        }
+    ],
+    "crew": [
+        {
+            "personId": "268307",
+            "nameId": "271888",
+            "name": "David Sloan",
+            "role": "Executive Producer",
+            "billingOrder": "01"
+        }
+    ],
+    "showType": "Series",
+    "hasImageArtwork": true,
+    "md5": "PnGUTfyw98uZMuZmvnZupg"
+}
+```
