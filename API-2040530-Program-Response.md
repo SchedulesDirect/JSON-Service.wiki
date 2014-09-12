@@ -117,13 +117,16 @@ md5: md5 hash value of the JSON. Mandatory.
         "description100": [
             {
                 "descriptionLanguage": "en",
-                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares secrets of auto-repair."
+                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares
+secrets of auto-repair."
             }
         ],
         "description1000": [
             {
                 "descriptionLanguage": "en",
-                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic shares secrets of auto-repair; exaggerating the benefits of cosmetics; Oscar Pistorius\" ex-girlfriend, Samantha Taylor; a barista talks about dealing with difficult customers."
+                "description": "The former executive chef of former Gov. Bob McDonnell; a mechanic 
+shares secrets of auto-repair; exaggerating the benefits of cosmetics; Oscar Pistorius\" 
+ex-girlfriend, Samantha Taylor; a barista talks about dealing with difficult customers."
             }
         ]
     },
@@ -160,5 +163,138 @@ md5: md5 hash value of the JSON. Mandatory.
     "showType": "Series",
     "hasImageArtwork": true,
     "md5": "PnGUTfyw98uZMuZmvnZupg"
+}
+```
+
+## A standard "Movie"
+```
+{
+    "programID": "MV000001930000",
+    "titles": [
+        {
+            "title120": "Strategic Air Command"
+        }
+    ],
+    "eventDetails": {
+        "subType": "Feature Film"
+    },
+    "descriptions": {
+        "description100": [
+            {
+                "descriptionLanguage": "en",
+                "description": "Ballplayer (James Stewart) with pregnant wife (June Allyson) 
+must fly bombers."
+            }
+        ],
+        "description1000": [
+            {
+                "descriptionLanguage": "en",
+                "description": "Saga of the US Air Force special bomber unit during the 
+Cold War era. A professional baseball player is recalled to military service because of 
+the expert flying skills he acquired during World War II. Although the athlete and his 
+wife are both reluctant to give up civilian life, both come to realize the importance 
+of the defense mission. The film features spectacular aerial footage of 
+big bombers on maneuvers."
+            }
+        ]
+    },
+    "genres": [
+        "Adventure"
+    ],
+    "contentRating": [
+        {
+            "body": "British Board of Film Classification",
+            "code": "U"
+        }
+    ],
+    "movie": {
+        "year": "1955",
+        "duration": 6840,
+        "qualityRating": [
+            {
+                "ratingsBody": "TMS",
+                "rating": "3",
+                "minRating": "1",
+                "maxRating": "4",
+                "increment": ".5"
+            }
+        ]
+    },
+    "cast": [
+        {
+            "personId": "29343",
+            "nameId": "29343",
+            "name": "James Stewart",
+            "role": "Actor",
+            "characterName": "Lt. Col. Robert `'Dutch'` Holland",
+            "billingOrder": "01"
+        },
+        {
+            "personId": "32",
+            "nameId": "32",
+            "name": "June Allyson",
+            "role": "Actor",
+            "characterName": "Sally Holland",
+            "billingOrder": "02"
+        },
+        {
+            "personId": "79660",
+            "nameId": "79660",
+            "name": "Frank Lovejoy",
+            "role": "Actor",
+            "characterName": "Gen. Ennis C. Hawkes",
+            "billingOrder": "03"
+        },
+        {
+            "personId": "7320",
+            "nameId": "7320",
+            "name": "Barry Sullivan",
+            "role": "Actor",
+            "characterName": "Lt. Col. Rocky Samford",
+            "billingOrder": "04"
+        },
+        {
+            "personId": "81806",
+            "nameId": "81806",
+            "name": "Bruce Bennett",
+            "role": "Actor",
+            "characterName": "Gen. Espy",
+            "billingOrder": "05"
+        },
+        {
+            "personId": "309418",
+            "nameId": "314095",
+            "name": "Rosemary DeCamp",
+            "role": "Actor",
+            "characterName": "Mrs. Thorne",
+            "billingOrder": "06"
+        }
+    ],
+    "crew": [
+        {
+            "personId": "72149",
+            "nameId": "72149",
+            "name": "Anthony Mann",
+            "role": "Director",
+            "billingOrder": "01"
+        }
+    ],
+    "showType": "Feature Film",
+    "recommendations": [
+        {
+            "programID": "MV000411500000",
+            "title120": "Legends of the Fall"
+        },
+        {
+            "programID": "MV000614850000",
+            "title120": "Saving Private Ryan"
+        },
+        {
+            "programID": "MV000068350000",
+            "title120": "Gallipoli"
+        }
+    ],
+    "hasImageArtwork": true,
+    "md5": "CMJ/aWrYDkGEVoa9pH1F7g"
 }
 ```
