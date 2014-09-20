@@ -1,5 +1,9 @@
 This is the first thing your client must do; almost all commands require a token in the header.
 
+A token is considered invalid if any of the following occurs
+* 24 hours elapse since the token was first granted
+* A new token is requested
+
 POST https://json.schedulesdirect.org/20140530/token
 
 with the body (click the "Raw" button) of the POST being:
