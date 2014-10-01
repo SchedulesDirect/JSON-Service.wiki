@@ -1,4 +1,4 @@
-GET https://json.schedulesdirect.org/20140530/status
+GET https://data2.schedulesdirect.org/20140530/status
 
 **Token: Required**
 
