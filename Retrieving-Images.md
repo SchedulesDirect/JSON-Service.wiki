@@ -77,7 +77,7 @@ https://data2.schedulesdirect.org/20140530/metadata/programs/{leftmost 10 charac
 ```
 https://data2.schedulesdirect.org/20140530/metadata/programs/EP00385190
 
-
+**Token: Not Required**
 
 Which returns:
 ```
@@ -113,6 +113,8 @@ The program object also contains nameId and personId elements. The actor Lauren 
 
 GET https://data2.schedulesdirect.org/20140530/metadata/celebrity/68293
 
+**Token: Not Required**
+
 Returns
 ```
 [
@@ -145,6 +147,8 @@ The returned JSON may contain a "rootId". If it does, you may obtain information
 https://data2.schedulesdirect.org/20140530/metadata/programs/{rootId}
 ```
 GET https://data2.schedulesdirect.org/20140530/metadata/programs/33125
+
+**Token: Not Required**
 
 Which returns:
 
@@ -191,3 +195,5 @@ https://data2.schedulesdirect.org/20140530/image/{uri}
 ```
 So:
 https://data2.schedulesdirect.org/20140530/image/movies/AllPhotos/35605/35605_aa.jpg
+
+**Token: Not Required**
