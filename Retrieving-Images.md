@@ -71,7 +71,9 @@ If the program contains a boolean called "hasImageArtwork" and it is TRUE, this 
 }
 ```
 
-The available image artwork would then be accessed by using the following URL:
+##Retrieving JSON index based on programID.
+
+The available image artwork index is retrieved by using the following URL:
 ```
 POST https://data2.schedulesdirect.org/20140530/metadata/programs/
 ```
@@ -84,7 +86,7 @@ The body of the message should contain the leftmost 10 characters of the program
 ["SH00712240", "EP00714290"]
 ```
 
-Which will return something like:
+Which will return an index of what content is available:
 
 ```
 [{"uri":"assets/p282288_b_h3_aa.jpg","height":"270","width":"360","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h5_aa.jpg","height":"135","width":"180","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h6_aa.jpg","height":"540","width":"720","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h9_aa.jpg","height":"1080","width":"1440","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v2_aa.jpg","height":"180","width":"135","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v3_aa.jpg","height":"360","width":"270","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v4_aa.jpg","height":"720","width":"540","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v5_aa.jpg","height":"360","width":"240","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v6_aa.jpg","height":"180","width":"120","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v7_aa.jpg","height":"720","width":"480","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v8_aa.jpg","height":"1440","width":"960","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v9_aa.jpg","height":"1440","width":"1080","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}}]
@@ -97,52 +99,7 @@ Note that the second response was actually an error.
 
 You may batch up to 5000 elements in each request.
 
-To retrieve a particular image, use the URI:
-```
-https://data2.schedulesdirect.org/20140530/image/{uri}
-```
-So:
-
-GET https://data2.schedulesdirect.org/20140530/image/assets/p184655_b_h3_aa.jpg
-
-This will send your client a 303 redirect which it must follow in order to retrieve the actual image:
-
-https://s3.amazonaws.com/schedulesdirect-API20140530/assets/p184655_b_h3_aa.jpg
-
-**NOTE**: If the URI is already "complete" and contains the S3 URL, then your client should access S3 directly.
-
-The program object also contains nameId and personId elements. The actor Lauren Graham has a nameId of 68293, so
-
-GET https://data2.schedulesdirect.org/20140530/metadata/celebrity/68293
-
-**Token: Not Required**
-
-Returns
-```
-[
-    {
-        "uri": "assets/35605_aq.jpg",
-        "height": "288",
-        "width": "432",
-        "category": "Scene Still",
-        "caption": {
-            "content": "Billy Bob Thornton and Lauren Graham in Terry Zwigoff's BAD SANTA.",
-            "lang": "en"
-        },
-        "rootId": "33125",
-        "title": "Bad Santa"
-    },
-    
-	<snip>
-	
-    }
-```
-
-Your grabber may use the same /image/ call with the URI to retrieve that image:
-```
-https://data2.schedulesdirect.org/20140530/image/{uri}
-```
-https://data2.schedulesdirect.org/20140530/image/assets/35605_aq.jpg
+##Retrieving JSON index based on rootId.
 
 The returned JSON may contain a "rootId". If it does, you may obtain information using:
 ```
@@ -191,13 +148,54 @@ Which returns:
 	<snip>
 ```
 
-You may also batch your request as detailed above using a POST.
+##Retrieving an image
+
+To retrieve a particular image, use the URI from the JSON index.
+
+```
+https://data2.schedulesdirect.org/20140530/image/{uri}
+```
+So:
+
+GET https://data2.schedulesdirect.org/20140530/image/assets/p184655_b_h3_aa.jpg
+
+This will send your client a 303 redirect which it must follow in order to retrieve the actual image:
+
+https://s3.amazonaws.com/schedulesdirect-API20140530/assets/p184655_b_h3_aa.jpg
+
+**NOTE**: If the URI is already "complete" and contains the S3 URL, then your client should access S3 directly.
+
+##Retrieving images for a particular celebrity.
+
+The program object also contains nameId and personId elements in the cast and crew section. The actor Lauren Graham has a nameId of 68293, so
+
+GET https://data2.schedulesdirect.org/20140530/metadata/celebrity/68293
+
+**Token: Not Required**
+
+Returns
+```
+[
+    {
+        "uri": "assets/35605_aq.jpg",
+        "height": "288",
+        "width": "432",
+        "category": "Scene Still",
+        "caption": {
+            "content": "Billy Bob Thornton and Lauren Graham in Terry Zwigoff's BAD SANTA.",
+            "lang": "en"
+        },
+        "rootId": "33125",
+        "title": "Bad Santa"
+    },
+    
+	<snip>
+	
+    }
+```
 
 Your grabber may use the same /image/ call with the URI to retrieve that image:
 ```
 https://data2.schedulesdirect.org/20140530/image/{uri}
 ```
-So:
-https://data2.schedulesdirect.org/20140530/image/movies/AllPhotos/35605/35605_aa.jpg
-
-**Token: Not Required**
+https://data2.schedulesdirect.org/20140530/image/assets/35605_aq.jpg
