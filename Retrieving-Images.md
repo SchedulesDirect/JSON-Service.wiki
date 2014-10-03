@@ -73,27 +73,29 @@ If the program contains a boolean called "hasImageArtwork" and it is TRUE, this 
 
 The available image artwork would then be accessed by using the following URL:
 ```
-https://data2.schedulesdirect.org/20140530/metadata/programs/{leftmost 10 characters}
+POST https://data2.schedulesdirect.org/20140530/metadata/programs/
 ```
-https://data2.schedulesdirect.org/20140530/metadata/programs/EP00385190
 
 **Token: Not Required**
 
-Which returns:
+The body of the message should contain the leftmost 10 characters of the programID:
+
 ```
-[
-    {
-        "uri": "assets/p184655_b_h3_aa.jpg",
-        "height": "270",
-        "width": "360",
-        "primary": "true",
-        "category": "Banner-L1",
-        "tier": "Series"
-    },
-    
-	<snip>
-]
+["SH00712240", "EP00714290"]
 ```
+
+Which will return something like:
+
+```
+[{"uri":"assets/p282288_b_h3_aa.jpg","height":"270","width":"360","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h5_aa.jpg","height":"135","width":"180","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h6_aa.jpg","height":"540","width":"720","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h9_aa.jpg","height":"1080","width":"1440","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v2_aa.jpg","height":"180","width":"135","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v3_aa.jpg","height":"360","width":"270","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v4_aa.jpg","height":"720","width":"540","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v5_aa.jpg","height":"360","width":"240","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v6_aa.jpg","height":"180","width":"120","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v7_aa.jpg","height":"720","width":"480","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v8_aa.jpg","height":"1440","width":"960","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v9_aa.jpg","height":"1440","width":"1080","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}}]
+{"response":"ERROR","code":6000,"serverID":"20140530.1","message":"This request (EP00714290) is invalid.","datetime":"2014-10-03T18:29:20Z"}
+```
+
+Each element is JSON, but the entire response is **not**.
+
+Note that the second response was actually an error.
+
+You may batch up to 5000 elements in each request.
 
 To retrieve a particular image, use the URI:
 ```
@@ -188,6 +190,8 @@ Which returns:
     },
 	<snip>
 ```
+
+You may also batch your request as detailed above using a POST.
 
 Your grabber may use the same /image/ call with the URI to retrieve that image:
 ```
