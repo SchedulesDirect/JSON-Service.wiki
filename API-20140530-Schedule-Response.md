@@ -38,6 +38,20 @@ The following are optional, but can be used to indicate additional information.
 * liveTapeDelay - is this showing Live, or Tape Delayed?. Possible values: "Live", "Tape", "Delay".
 * isPremiereOrFinale - Values are: "Season Premiere", "Season Finale", "Series Premiere", "Series Finale"
 * ratings - an array of ratings values.
+** body: what classification body is providing the rating?
+** code: what rating was assigned?
+
+Example:
+```
+"ratings": [
+                {
+                    "body": "USA Parental Rating",
+                    "code": "TVPG"
+                }
+            ]
+```
+
+Programs may be rated by various bodies, so your code should iterate through the bodies and use the one appropriate for your locale.
 
 audioProperties - optional. An array of audio properties.
 * cc - Close Captioned
