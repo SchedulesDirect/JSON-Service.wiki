@@ -75,7 +75,7 @@ If the program contains a boolean called "hasImageArtwork" and it is TRUE, this 
 
 The available image artwork index is retrieved by using the following URL:
 ```
-POST https://data2.schedulesdirect.org/20140530/metadata/programs/
+POST https://json.schedulesdirect.org/20140530/metadata/programs/
 ```
 
 **Token: Not Required**
@@ -103,9 +103,9 @@ You may batch up to 5000 elements in each request.
 
 The returned JSON may contain a "rootId". If it does, you may obtain information using:
 ```
-https://data2.schedulesdirect.org/20140530/metadata/programs/{rootId}
+https://json.schedulesdirect.org/20140530/metadata/programs/{rootId}
 ```
-GET https://data2.schedulesdirect.org/20140530/metadata/programs/33125
+GET https://json.schedulesdirect.org/20140530/metadata/programs/33125
 
 **Token: Not Required**
 
@@ -153,11 +153,11 @@ Which returns:
 To retrieve a particular image, use the URI from the JSON index.
 
 ```
-https://data2.schedulesdirect.org/20140530/image/{uri}
+https://json.schedulesdirect.org/20140530/image/{uri}
 ```
 So:
 
-GET https://data2.schedulesdirect.org/20140530/image/assets/p184655_b_h3_aa.jpg
+GET https://json.schedulesdirect.org/20140530/image/assets/p184655_b_h3_aa.jpg
 
 This will send your client a 303 redirect which it must follow in order to retrieve the actual image:
 
@@ -169,7 +169,7 @@ https://s3.amazonaws.com/schedulesdirect-API20140530/assets/p184655_b_h3_aa.jpg
 
 The program object also contains nameId and personId elements in the cast and crew section. The actor Lauren Graham has a nameId of 68293, so
 
-GET https://data2.schedulesdirect.org/20140530/metadata/celebrity/68293
+GET https://json.schedulesdirect.org/20140530/metadata/celebrity/68293
 
 **Token: Not Required**
 
@@ -196,6 +196,6 @@ Returns
 
 Your grabber may use the same /image/ call with the URI to retrieve that image:
 ```
-https://data2.schedulesdirect.org/20140530/image/{uri}
+https://json.schedulesdirect.org/20140530/image/{uri}
 ```
-https://data2.schedulesdirect.org/20140530/image/assets/35605_aq.jpg
+https://json.schedulesdirect.org/20140530/image/assets/35605_aq.jpg
