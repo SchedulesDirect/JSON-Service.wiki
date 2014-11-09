@@ -90,7 +90,8 @@ You may receive the following as a response element:
 
 ```
 {"stationID":"17021","response":"ERROR","serverID":"20140530.1",
-"code":2201,"message":"The stationID you requested has been marked as deleted and will be purged.",
+"code":2201,
+"message":"The stationID you requested has been marked as deleted and will be purged.",
 "datetime":"2014-11-09T13:18:52Z"}
 ```
 
