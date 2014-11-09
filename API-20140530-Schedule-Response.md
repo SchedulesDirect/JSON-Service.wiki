@@ -89,7 +89,9 @@ The following metadata is associated with the schedule (it is not inside the pro
 You may receive the following as a response element:
 
 ```
-{"stationID":"17021","response":"ERROR","serverID":"20140530.1","code":2201,"message":"The stationID you requested has been marked as deleted and will be purged.","datetime":"2014-11-09T13:18:52Z"}
+{"stationID":"17021","response":"ERROR","serverID":"20140530.1",
+"code":2201,"message":"The stationID you requested has been marked as deleted and will be purged.",
+"datetime":"2014-11-09T13:18:52Z"}
 ```
 
 This occurs if the lineup has not yet been updated to reflect that a stationID has been deleted, so requesting data for the stationID will result in an error. This may also occur if the lineup has been updated on the server side, but the client hasn't downloaded an updated lineup map.
