@@ -53,6 +53,15 @@ Example:
 
 Programs may be rated by various bodies, so your code should iterate through the bodies and use the one appropriate for your locale.
 
+* multipart - indicates whether the program is one of a series.
+
+```
+"multipart": {
+                "partNumber": 1,
+                "totalParts": 3
+            }
+```
+
 audioProperties - optional. An array of audio properties.
 * cc - Close Captioned
 * DD
