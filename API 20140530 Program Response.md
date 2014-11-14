@@ -1,5 +1,36 @@
 Your code must be able to process UTF-8 characters.
 
+The response may look like this:
+```
+{
+    "response": "PROGRAMID_QUEUED",
+    "code": 6001,
+    "serverID": "20140530.1",
+    "message": "Fetching programID:SH012423280000  Retry.",
+    "datetime": "2014-11-14T19:15:54Z"
+}
+```
+
+If your program receives this response, it should retry, because a server-side fault occurred and a valid programID should have been available but wasn't, so the server will regenerate the JSON for this programID. This is a soft failure.
+
+If the response looks like this:
+
+```
+{
+    "response": "INVALID_PROGRAMID",
+    "code": 6000,
+    "serverID": "20140530.1",
+    "message": "Invalid programID:ZZ01234567891234",
+    "datetime": "2014-11-14T19:17:54Z"
+}
+```
+
+then the requested programID is invalid. This is a hard failure.
+
+The rest of this document explains the fields contained in a valid JSON response.
+
+***
+
 programID: 14 characters. Mandatory.
 
 ***
