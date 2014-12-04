@@ -98,10 +98,28 @@ The following metadata is associated with the schedule (it is not inside the pro
 You may receive the following as a response element:
 
 ```
-{"stationID":"17021","response":"ERROR","serverID":"20140530.1",
-"code":2201,
-"message":"The stationID you requested has been marked as deleted and will be purged.",
-"datetime":"2014-11-09T13:18:52Z"}
+{
+    "stationID": "17021",
+    "response": "ERROR",
+    "serverID": "20140530.1",
+    "code": 2201,
+    "message": "The stationID you requested has been marked as deleted and will be purged.",
+    "datetime": "2014-11-09T13:18:52Z"
+}
 ```
 
 This occurs if the lineup has not yet been updated to reflect that a stationID has been deleted, so requesting data for the stationID will result in an error. This may also occur if the lineup has been updated on the server side, but the client hasn't downloaded an updated lineup map.
+
+```
+{
+    "response": "SCHEDULE_QUEUED",
+    "code": 7000,
+    "serverID": "20140530.1",
+    "message": "The schedule you requested has been queued for generation but is not yet ready for download. Retry.",
+    "datetime": "2014-12-04T20:38:15Z",
+    "stationID": "50475",
+    "retryTime": "2014-12-04T20:48:15Z"
+}
+```
+
+The server creates schedules just-in-time based on user requests and channels which are active. If you receive the above response, your code should honor the "retryTime" parameter and wait at least this long before retrying to download the schedule. This will give the backend system enough time to generate the schedule for you.
