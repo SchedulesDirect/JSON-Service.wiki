@@ -88,7 +88,7 @@ The following metadata is associated with the schedule (it is not inside the pro
 * md5 - 22 characters. Mandatory. What is the MD5 for this schedule (stationID and programs elements) - metadata is not included in the MD5 calculation.
 * startDate - the start date of the JSON schedule. Mandatory. "YYYY-MM-DD"
 * endDate - the end date of the JSON schedule. Mandatory. "YYYY-MM-DD"
-* days - integer. The number of days of data. Mandatory. Will be either 2, 4, or 13.
+* days - integer. The number of days of data. Mandatory. Typically will be either 2, 4, or 14. If there is less than 14 days of data upstream, the days parameter will indicate the actual number of days of schedule data.
 
 
 ***
