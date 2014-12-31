@@ -27,6 +27,12 @@ Response:
             "ID": "USA-PA37765-QAM",
             "modified": "2014-05-06T14:50:02Z",
             "uri": "/20140530/lineups/USA-PA37765-QAM"
+        },
+        {
+            "ID": "USA-WI61859-DEFAULT",
+            "modified": "1970-01-01T00:00:00Z",
+            "uri": "/20140530/lineups/USA-WI61859-DEFAULT",
+            "isDeleted": true
         }
     ],
     "lastDataUpdate": "2014-05-19T14:44:34Z",
@@ -42,3 +48,5 @@ Response:
     "code": 0
 }
 ```
+
+**NOTE**: If a lineup has been marked as deleted at the headend, then your code may wish to notify the user.
