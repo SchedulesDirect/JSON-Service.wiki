@@ -50,3 +50,19 @@ Response:
 ```
 
 **NOTE**: If a lineup has been marked as deleted at the headend, then your code may wish to notify the user.
+
+If the service is offline, the complete response will be:
+
+```
+{
+    "systemStatus": [
+        {
+            "date": "2015-04-22T00:00:00Z",
+            "status": "Offline",
+            "details": "Service affected due to upstream maintenance."
+        }
+    ]
+}
+```
+
+Your code should disconnect and retry later.
