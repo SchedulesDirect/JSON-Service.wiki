@@ -27,7 +27,7 @@ The server will respond with one of the following:
 }
 ```
 
-If the system is down, you may receive:
+If the system is down, you will receive:
 
 ```
 {
