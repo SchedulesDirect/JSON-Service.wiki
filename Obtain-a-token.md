@@ -27,7 +27,20 @@ The server will respond with one of the following:
 }
 ```
 
-TODO: include error responses.
+If the system is down, you may receive:
+
+```
+{
+    "response": "SERVICE_OFFLINE",
+    "code": 3000,
+    "serverID": "20141201.web.1",
+    "message": "Server offline for maintenance.",
+    "datetime": "2015-04-23T00:03:32Z",
+    "token": "CAFEDEADBEEFCAFEDEADBEEFCAFEDEADBEEFCAFE"
+}
+```
+
+If the service is offline you should disconnect and retry in 30 minutes.
 
 The "token" must be passed to the server as part of the header for all requests.
 
