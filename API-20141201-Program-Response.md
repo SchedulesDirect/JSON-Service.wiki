@@ -48,7 +48,8 @@ episodeTitle150: 150 character episode title. Optional.
 ***
 
 * descriptions: array containing descriptions of the program. Optional. 
-description100: array containing short description of the program.  The
+
+* description100: array containing short description of the program.  The
 description contained will have a maximum of 100 characters.  Optional.
 
 * description1000: array containing long description of the program. The
