@@ -173,6 +173,9 @@ duration: Duration of the program without commercials (in integer seconds). Opti
 
 ***
 
+episodeImage: Contains a link to an image from this particular episode. Optional.
+
+***
 md5: md5 hash value of the JSON. Mandatory.
 
 # Example of a program response
