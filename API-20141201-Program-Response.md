@@ -101,6 +101,7 @@ metadata: key / value array of metadata about the program. Optional. Consists of
 * value: array consisting of:
   * season: string indicating the season number. Mandatory.
   * episode: string indicating the episode number. Optional.
+  * totalEpisodes: a string indicating the total number of episodes. Optional.
 
 ***
 
