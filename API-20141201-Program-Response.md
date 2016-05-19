@@ -133,7 +133,7 @@ Consists of the following fields:
 movie: array of information specific to a movie type. Optional, and only
 found with "MV" programIDs.  Consists of the following fields:
 * year: YYYY. The year the movie was released. Optional.
-* duration: Duration (in integer seconds). Optional.
+* duration: Duration (in integer seconds). Optional. **NOTE: in a future API this will be removed from the movie array and will be an element of the program itself.**
 * qualityRating: an array of ratings for the quality of the movie. Optional. Consists of the following fields:
   * ratingsBody: string indicating whose opinion this is. Mandatory.
   * rating: string indicating the rating. Mandatory.
@@ -166,6 +166,10 @@ fields:
 ***
 	
 hasImageArtwork: boolean indicating that there are images available for this program. Optional.	
+
+***
+
+duration: Duration of the program without commercials (in integer seconds). Optional.
 
 ***
 
