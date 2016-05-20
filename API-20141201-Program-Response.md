@@ -97,11 +97,15 @@ keyWords: array containing the following elements:
 ***
 
 metadata: key / value array of metadata about the program. Optional. Consists of the following fields:
-* key - string indicating who is providing the information. Example: "Tribune"
+* key - string indicating who is providing the information. Example: "Gracenote"
 * value: array consisting of:
-  * season: string indicating the season number. Mandatory.
-  * episode: string indicating the episode number. Optional.
-  * totalEpisodes: a string indicating the total number of episodes. Optional.
+  * season: integer indicating the season number. Mandatory.
+  * episode: integer indicating the episode number. Optional.
+  * totalEpisodes: an integer indicating the total number of episodes.
+    **Note**: in an "EP" program this indicates the total number
+   of episodes in this season.  In an "SH" program, it will indicate the
+   total number of episodes in the series. Optional.
+  * totalSeasons: integer indicating the total number of seasons in the series. **SH** programs only. Optional.
 
 ***
 
@@ -176,6 +180,18 @@ duration: Duration of the program without commercials (in integer seconds). Opti
 episodeImage: Contains a link to an image from this particular episode. Optional.
 
 ***
+
+awards: an array containing elements consisting of the following fields:
+* name: string containing the name of the award. Optional.
+* awardName: string containing the name of the award. Optional.
+* recipient: string containing the name of the recipient. Optional.
+* personId: personId of the recipient. Optional.
+* won: boolean. Optional.
+* year: string. Year of award. Optional.
+* category: string. Optional.
+
+***
+
 md5: md5 hash value of the JSON. Mandatory.
 
 # Example of a program response
