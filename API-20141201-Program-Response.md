@@ -199,170 +199,329 @@ md5: md5 hash value of the JSON. Mandatory.
 ## A standard "Episode"
 ```
 {
-    "programID": "EP000000260111",
+    "programID": "EP012599310061",
+    "resourceID": "8100033",
     "titles": [
         {
-            "title120": "227"
+            "title120": "Hot in Cleveland"
         }
     ],
     "descriptions": {
         "description100": [
             {
                 "descriptionLanguage": "en",
-                "description": "Mary witnesses the infidelity of Rose's boyfriend while on a trip to Atlantic City."
+                "description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies."
             }
         ],
         "description1000": [
             {
                 "descriptionLanguage": "en",
-                "description": "Mary witnesses the infidelity of Rose's boyfriend (Kevin Peter Hall) while on a trip to Atlantic City."
+                "description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies and the two rival hairdressers at Elka's favorite salon."
             }
         ]
     },
-    "originalAirDate": "1990-02-03",
+    "originalAirDate": "2012-06-06",
     "genres": [
         "Sitcom"
     ],
-    "episodeTitle150": "Do Not Pass Go",
+    "episodeTitle150": "Blow Outs",
     "metadata": [
         {
             "Gracenote": {
-                "season": 5,
-                "episode": 18
+                "season": 3,
+                "episode": 24,
+                "totalEpisodes": 24
             }
         }
     ],
+    "duration": 1320,
+    "cast": [
+        {
+            "billingOrder": "01",
+            "role": "Actor",
+            "nameId": "154",
+            "personId": "154",
+            "name": "Valerie Bertinelli",
+            "characterName": "Melanie Moretti"
+        },
+        {
+            "billingOrder": "02",
+            "role": "Actor",
+            "nameId": "1918",
+            "personId": "1918",
+            "name": "Betty White",
+            "characterName": "Elka Ostrovsky"
+        },
+        {
+            "billingOrder": "03",
+            "role": "Actor",
+            "nameId": "65675",
+            "personId": "65675",
+            "name": "Wendie Malick",
+            "characterName": "Victoria Chase"
+        },
+        {
+            "billingOrder": "04",
+            "role": "Actor",
+            "nameId": "71516",
+            "personId": "71516",
+            "name": "Jane Leeves",
+            "characterName": "Joy Scroggs"
+        },
+        {
+            "billingOrder": "05",
+            "role": "Guest Star",
+            "nameId": "639710",
+            "personId": "618197",
+            "name": "Elizabeth J. Carlisle",
+            "characterName": "Shamed Woman"
+        },
+        {
+            "billingOrder": "06",
+            "role": "Guest Star",
+            "nameId": "691245",
+            "personId": "664581",
+            "name": "Carol Herman",
+            "characterName": "Mrs. Magee"
+        },
+        {
+            "billingOrder": "07",
+            "role": "Guest Star",
+            "nameId": "1345",
+            "personId": "1345",
+            "name": "Regis Philbin",
+            "characterName": "Pierre"
+        },
+        {
+            "billingOrder": "08",
+            "role": "Guest Star",
+            "nameId": "15748",
+            "personId": "15748",
+            "name": "David Spade",
+            "characterName": "Christopher"
+        }
+    ],
+    "entityType": "Episode",
+    "showType": "Series",
+    "hasImageArtwork": true,
+    "episodeImage": {
+        "width": "240",
+        "height": "360",
+        "uri": "assets/p9094920_e_v5_ab.jpg",
+        "category": "Iconic",
+        "primary": "true",
+        "tier": "Episode"
+    },
+    "md5": "k7AvJ/yw4P9shqMgw7YlbA"
+}
+```
+
+This is the "SH" for the same series:
+```
+{
+    "programID": "SH012599310000",
+    "resourceID": "8100033",
+    "titles": [
+        {
+            "title120": "Hot in Cleveland"
+        }
+    ],
+    "descriptions": {
+        "description100": [
+            {
+                "descriptionLanguage": "en",
+                "description": "Best friends rediscover themselves in Ohio."
+            }
+        ],
+        "description1000": [
+            {
+                "descriptionLanguage": "en",
+                "description": "When their plane has trouble while on a flight to Paris, three glamorous LA women find themselves in a completely new and unexpected place. Feeling the need for a girls-only, once-in-a-lifetime trip, Melanie cashes in her airline miles to finance a trip to the city of light for herself and her two best friends, Joy and Victoria, all \"of a certain age\" and feeling less than desirable. They never make it to Paris, though -- when the stricken plane lands in Cleveland, the women suddenly find they're popular with the men there. Realizing that while they may be lukewarm in LA, they're hot in Cleveland, the women decide to relocate. They immediately fall in love with their rental house. It takes a little longer, however, for them to warm up to the house's longtime caretaker (Betty White)."
+            }
+        ]
+    },
+    "originalAirDate": "2010-06-16",
+    "genres": [
+        "Sitcom"
+    ],
+    "metadata": [
+        {
+            "Gracenote": {
+                "totalEpisodes": 153,
+                "totalSeasons": 6
+            }
+        }
+    ],
+    "keyWords": {
+        "Mood": [
+            "Hilarious",
+            "Charming",
+            "Spirited"
+        ],
+        "Time Period": [
+            "2010s"
+        ],
+        "Character": [
+            "Middle-aged woman",
+            "Friend",
+            "Caretaker",
+            "Actress",
+            "Beautician",
+            "Neighbor"
+        ],
+        "Setting": [
+            "Cleveland",
+            "House"
+        ],
+        "Subject": [
+            "Midlife crisis",
+            "Relocation",
+            "Female bonding",
+            "Dating"
+        ]
+    },
     "contentRating": [
         {
             "body": "USA Parental Rating",
-            "code": "TVG"
+            "code": "TVPG"
         }
     ],
     "cast": [
         {
             "billingOrder": "01",
             "role": "Actor",
-            "nameId": "72873",
-            "personId": "72873",
-            "name": "Marla Gibbs"
+            "nameId": "154",
+            "personId": "154",
+            "name": "Valerie Bertinelli",
+            "characterName": "Melanie Moretti"
         },
         {
             "billingOrder": "02",
             "role": "Actor",
-            "nameId": "192173",
-            "personId": "190403",
-            "name": "Hal Williams"
+            "nameId": "1918",
+            "personId": "1918",
+            "name": "Betty White",
+            "characterName": "Elka Ostrovsky"
         },
         {
             "billingOrder": "03",
             "role": "Actor",
-            "nameId": "154807",
-            "personId": "154630",
-            "name": "Alaina Reed-Hall"
+            "nameId": "65675",
+            "personId": "65675",
+            "name": "Wendie Malick",
+            "characterName": "Victoria Chase"
         },
         {
             "billingOrder": "04",
             "role": "Actor",
-            "nameId": "546796",
-            "personId": "153546",
-            "name": "Jackée Harry"
-        },
-        {
-            "billingOrder": "05",
-            "role": "Actor",
-            "nameId": "53538",
-            "personId": "53538",
-            "name": "Regina King"
-        },
-        {
-            "billingOrder": "06",
-            "role": "Actor",
-            "nameId": "104016",
-            "personId": "104016",
-            "name": "Helen Martin"
-        },
-        {
-            "billingOrder": "07",
-            "role": "Actor",
-            "nameId": "347015",
-            "personId": "338141",
-            "name": "Curtis Baldwin"
-        },
-        {
-            "billingOrder": "08",
-            "role": "Actor",
-            "nameId": "231167",
-            "personId": "228162",
-            "name": "Toukie Smith"
-        },
-        {
-            "billingOrder": "09",
-            "role": "Actor",
-            "nameId": "50723",
-            "personId": "50723",
-            "name": "Paul Winfield"
-        },
-        {
-            "billingOrder": "10",
-            "role": "Actor",
-            "nameId": "77420",
-            "personId": "77420",
-            "name": "Stoney Jackson"
-        },
-        {
-            "billingOrder": "11",
-            "role": "Actor",
-            "nameId": "7314",
-            "personId": "7314",
-            "name": "Barry Sobel"
-        },
-        {
-            "billingOrder": "12",
-            "role": "Guest Star",
-            "nameId": "80219",
-            "personId": "80219",
-            "name": "Earl Boen"
-        },
-        {
-            "billingOrder": "13",
-            "role": "Guest Star",
-            "nameId": "379848",
-            "personId": "370973",
-            "name": "Cyndi James Gossett"
-        },
-        {
-            "billingOrder": "14",
-            "role": "Guest Star",
-            "nameId": "716",
-            "personId": "716",
-            "name": "Kevin Peter Hall"
-        },
-        {
-            "billingOrder": "15",
-            "role": "Guest Star",
-            "nameId": "406389",
-            "personId": "397514",
-            "name": "Farrell Mayer"
-        },
-        {
-            "billingOrder": "16",
-            "role": "Guest Star",
-            "nameId": "1840",
-            "personId": "1840",
-            "name": "Luther Vandross"
-        },
-        {
-            "billingOrder": "17",
-            "role": "Guest Star",
-            "nameId": "446311",
-            "personId": "437436",
-            "name": "Thomas Nelson Webb"
+            "nameId": "71516",
+            "personId": "71516",
+            "name": "Jane Leeves",
+            "characterName": "Joy Scroggs"
         }
     ],
-    "entityType": "Episode",
+    "crew": [
+        {
+            "billingOrder": "01",
+            "role": "Executive Producer",
+            "nameId": "153066",
+            "personId": "86955",
+            "name": "Sean Hayes"
+        },
+        {
+            "billingOrder": "02",
+            "role": "Executive Producer",
+            "nameId": "646590",
+            "personId": "624973",
+            "name": "Todd Milliner"
+        }
+    ],
+    "entityType": "Show",
     "showType": "Series",
+    "recommendations": [
+        {
+            "programID": "SH007633980000",
+            "title120": "The New Adventures of Old Christine"
+        },
+        {
+            "programID": "SH011580820000",
+            "title120": "Cougar Town"
+        },
+        {
+            "programID": "SH014076210000",
+            "title120": "Happily Divorced"
+        }
+    ],
+    "awards": [
+        {
+            "recipient": "Betty White",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "1918",
+            "year": "2011",
+            "category": "Outstanding Performance by an Ensemble in a Comedy Series"
+        },
+        {
+            "recipient": "Betty White",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "1918",
+            "won": true,
+            "year": "2011",
+            "category": "Outstanding Performance by a Female Actor in a Comedy Series"
+        },
+        {
+            "recipient": "Wendie Malick",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "65675",
+            "year": "2011",
+            "category": "Outstanding Performance by an Ensemble in a Comedy Series"
+        },
+        {
+            "recipient": "Valerie Bertinelli",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "154",
+            "year": "2011",
+            "category": "Outstanding Performance by an Ensemble in a Comedy Series"
+        },
+        {
+            "recipient": "Jane Leeves",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "71516",
+            "year": "2011",
+            "category": "Outstanding Performance by an Ensemble in a Comedy Series"
+        },
+        {
+            "recipient": "Betty White",
+            "name": "Emmy (Primetime)",
+            "awardName": "Emmy (Primetime)",
+            "personId": "1918",
+            "year": "2011",
+            "category": "Outstanding Supporting Actress in a Comedy Series"
+        },
+        {
+            "recipient": "Betty White",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "1918",
+            "won": true,
+            "year": "2012",
+            "category": "Outstanding Performance by a Female Actor in a Comedy Series"
+        },
+        {
+            "recipient": "Betty White",
+            "name": "Screen Actors Guild Awards",
+            "awardName": "Screen Actors Guild Awards",
+            "personId": "1918",
+            "year": "2013",
+            "category": "Outstanding Performance by a Female Actor in a Comedy Series"
+        }
+    ],
     "hasImageArtwork": true,
-    "md5": "2r4b3RA1xq4iK4NNF3GOAg"
+    "md5": "NCI2s7FTCf3NY9Cbv1tpjg"
 }
 ```
 
