@@ -167,7 +167,7 @@ https://s3.amazonaws.com/schedulesdirect-API20140530/assets/p184655_b_h3_aa.jpg
 
 ##Retrieving images for a particular celebrity.
 
-The program object also contains nameId and personId elements in the cast and crew section. The actor Lauren Graham has a nameId of 68293, so
+The program object also contains nameId and personId elements in the cast and crew section. The actor Lauren Graham has a personId of 68293, so
 
 GET https://json.schedulesdirect.org/20140530/metadata/celebrity/68293
 
@@ -193,6 +193,8 @@ Returns
 	
     }
 ```
+
+NOTE: personID is preferred, and always refers to a particular person. A person may have multiple names, due to marriage/divorce, or alternate spellings: "Ed" vs. "Edward" could have two different nameIDs, but would reference the same personID.
 
 Your grabber may use the same /image/ call with the URI to retrieve that image:
 ```
