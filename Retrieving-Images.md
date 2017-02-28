@@ -4,9 +4,9 @@ If the program contains a boolean called "hasImageArtwork" and it is TRUE,
 this means that this particular program has artwork available, such as DVD
 coverart, stills from the program, title cards, etc.
 
-**NOTE**: "hasImageArtwork" is deprecated as of API-20141201. It will not be
-included in the next API and is replaced with more-specific booleans, which
-are now included in the JSON response for forward-compatibility.
+**NOTE**: "hasImageArtwork" is end-of-life  as of API-20141201. It will not
+be included in the next API and is replaced with more-specific booleans,
+which are now included in the JSON response for forward-compatibility.
 
 If the program contains a boolean called "hasSeriesArtwork" and it is TRUE,
 this means that this series has "SH" artwork available, and can
@@ -113,14 +113,22 @@ GET https://json.schedulesdirect.org/20141201/metadata/programs/{programID}
 
 If you wish to retrieve multiple indexes, use the POST endpoint.
 
-For backwards compatibility, you may either send the leftmost 10 characters of the programID:
+For backwards compatibility, you may either send the leftmost 10 characters
+of the programID:
 
 ```
 ["SH00712240", "EP00714290"]
 ```
 
-Which will return an index of what content is available. If you send the
-leftmost 10 for an EP type, you will receive the SH program artwork.
+or the full 14 characters.
+
+**NOTE**: 10-character programIDs for images is end-of-life as of API-20141201.
+The next API will require a 14-character programID for images.
+
+The response from the API will return an index of what content is available.
+
+If you send the leftmost 10 for an EP type, you will receive the SH program
+artwork because the server won't know which episode image artwork to reply with.
 
 **NOTE**: to receive specific artwork for "hasEpisodeArtwork", "hasMovieArtwork"
 or "hasSportsArtwork", you must send the full 14 character programID.
@@ -138,7 +146,8 @@ You may batch up to 5000 elements in each request.
 
 ##Retrieving JSON index based on rootId.
 
-The returned JSON may contain a "rootId". If it does, you may obtain information using:
+The returned JSON may contain a "rootId". If it does, you may obtain
+information using:
 ```
 https://json.schedulesdirect.org/20141201/metadata/programs/{rootId}
 ```
@@ -196,13 +205,16 @@ So:
 
 GET https://json.schedulesdirect.org/20141201/image/assets/p184655_b_h3_aa.jpg
 
-This will send your client a 303 redirect which it must follow in order to retrieve the actual image.
+This will send your client a 303 redirect which it must follow in order to
+retrieve the actual image.
 
-**NOTE**: If the URI is already "complete" and contains the S3 URL, then your client should access S3 directly.
+**NOTE**: If the URI is already "complete" and contains the S3 URL, then
+your client should access S3 directly.
 
 ##Retrieving images for a particular celebrity.
 
-The program object also contains nameId and personId elements in the cast and crew section. The actor Lauren Graham has a personId of 68293, so
+The program object also contains nameId and personId elements in the cast
+and crew section.  The actor Lauren Graham has a personId of 68293, so
 
 https://json.schedulesdirect.org/20141201/metadata/celebrity/68293
 
