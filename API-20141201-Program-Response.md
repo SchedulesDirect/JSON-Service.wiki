@@ -111,10 +111,17 @@ metadata: key / value array of metadata about the program. Optional. Consists of
 
 entityType: string. Mandatory.
 
-[Show | Episode | Sports | Movie]
+* Episode
+* Miniseries
+* Movie
+* Paid Program
+* Series
+* Show
+* Special
+* Sports
+* TV Movie
 
-**NOTE**: Not all sports events will have a leading "SP" programID; your
-application should use the entity type.
+**NOTE**: Not all sports events will have a leading "SP" programID; your application should use the entity type.
 
 ***
 
