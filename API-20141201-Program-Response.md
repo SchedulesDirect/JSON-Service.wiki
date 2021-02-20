@@ -127,6 +127,7 @@ entityType: string. Mandatory.
 * Sport Event
 * Sports
 * Team Event
+* Trailer
 * TV Movie
 
 **NOTE**: Not all sports events will have a leading "SP" programID; your application should use the entity type.
