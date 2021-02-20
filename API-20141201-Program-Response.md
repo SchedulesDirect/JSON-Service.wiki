@@ -125,6 +125,7 @@ entityType: string. Mandatory.
 * Show
 * Special
 * Sport Event
+* Sport-Related Episode
 * Sports
 * Team Event
 * Trailer
