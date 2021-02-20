@@ -118,6 +118,7 @@ entityType: string. Mandatory.
 * Paid Program
 * Preview
 * Series
+* Short Film
 * Show
 * Special
 * Sports
