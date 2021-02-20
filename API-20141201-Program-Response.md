@@ -123,6 +123,7 @@ entityType: string. Mandatory.
 * Short Film
 * Show
 * Special
+* Sport Event
 * Sports
 * Team Event
 * TV Movie
