@@ -40,6 +40,7 @@ programID: 14 characters. Mandatory.
 
 titles: array containing program titles. Mandatory.
 * title120: 120 character description of the program. Mandatory.
+* titleLanguage: Optional. However, in a future version of the API, this will be a Mandatory value.
 
 ***
 
