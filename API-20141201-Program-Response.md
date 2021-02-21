@@ -115,6 +115,7 @@ entityType: string. Mandatory.
 * Compilation
 * Episode
 * Feature Film
+* Highlights
 * Miniseries
 * Movie
 * Music Video
