@@ -144,7 +144,7 @@ Note that the second response was actually an error.
 
 You may batch up to 5000 elements in each request.
 
-##Retrieving JSON index based on rootId.
+## Retrieving JSON index based on rootId.
 
 The returned JSON may contain a "rootId". If it does, you may obtain
 information using:
@@ -194,7 +194,7 @@ Which returns:
 	<snip>
 ```
 
-##Retrieving an image
+## Retrieving an image
 
 To retrieve a particular image, use the URI from the JSON index.
 
@@ -211,7 +211,7 @@ retrieve the actual image.
 **NOTE**: If the URI is already "complete" and contains the S3 URL, then
 your client should access S3 directly.
 
-##Retrieving images for a particular celebrity.
+## Retrieving images for a particular celebrity.
 
 The program object also contains nameId and personId elements in the cast
 and crew section.  The actor Lauren Graham has a personId of 68293, so
