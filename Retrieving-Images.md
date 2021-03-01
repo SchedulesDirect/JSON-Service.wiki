@@ -98,7 +98,7 @@ and sports will contain "hasSportsArtwork":
 
 ```
 
-##Retrieving JSON index based on programID.
+## Retrieving JSON index based on programID.
 
 The available image artwork index is retrieved by using the following URL:
 ```
