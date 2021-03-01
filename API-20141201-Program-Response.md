@@ -211,6 +211,7 @@ awards: an array containing elements consisting of the following fields:
 ***
 
 md5: md5 hash value of the JSON. Mandatory. This is the 22 character wide version which is the legacy MD5.
+
 MD5: 32-character "standard" MD5 hash of the JSON. Optional. However, in a future API, this will be Mandatory, and the "md5" will be removed.
 
 # Example of a program response
