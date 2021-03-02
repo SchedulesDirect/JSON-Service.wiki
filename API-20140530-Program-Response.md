@@ -129,6 +129,7 @@ hasImageArtwork: boolean indicating that there are images available for this pro
 ***
 
 md5: md5 hash value of the JSON. Mandatory. 22 characters wide.
+
 MD5: md5 hash value of the JSON. Optional, but will be mandatory in a future version of the API. 32 characters wide.
 
 *Note*: the "MD5" (all caps) version of the MD5 is the standard output of most languages. The shorter version is a historical artifact.
