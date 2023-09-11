@@ -109,16 +109,15 @@ metadata: key / value array of metadata about the program. Optional. Consists of
   * totalSeasons: integer indicating the total number of seasons in the series. **SH** programs only. Optional.
 
 ***
-
 entityType: string. Mandatory.
 
 * Compilation
 * Episode
-* Feature Film
 * Highlights
 * Miniseries
 * Movie
 * Music Video
+* Off Air
 * Paid Program
 * Preview
 * Series
@@ -128,6 +127,8 @@ entityType: string. Mandatory.
 * Sport Event
 * Sport-Related Episode
 * Sports
+* Sports
+* TBA 
 * Team Event
 * Trailer
 * TV Movie
