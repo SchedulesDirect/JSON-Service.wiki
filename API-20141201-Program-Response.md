@@ -244,59 +244,57 @@ hash: 32-character "standard" MD5 hash of the JSON. Optional. However, in a futu
 	"cast": [{
 		"billingOrder": "01",
 		"role": "Actor",
-		"nameId": "154",
-		"personId": "154",
 		"name": "Valerie Bertinelli",
-		"characterName": "Melanie Moretti"
+		"characterName": "Melanie Moretti",
+		"nameId": "154",
+		"personId": "154"
 	}, {
 		"billingOrder": "02",
 		"role": "Actor",
-		"nameId": "1918",
-		"personId": "1918",
 		"name": "Betty White",
-		"characterName": "Elka Ostrovsky"
+		"characterName": "Elka Ostrovsky",
+		"nameId": "1918",
+		"personId": "1918"
 	}, {
 		"billingOrder": "03",
 		"role": "Actor",
-		"nameId": "65675",
-		"personId": "65675",
 		"name": "Wendie Malick",
-		"characterName": "Victoria Chase"
+		"characterName": "Victoria Chase",
+		"nameId": "65675",
+		"personId": "65675"
 	}, {
 		"billingOrder": "04",
 		"role": "Actor",
-		"nameId": "71516",
-		"personId": "71516",
 		"name": "Jane Leeves",
-		"characterName": "Joy Scroggs"
+		"characterName": "Joy Scroggs",
+		"nameId": "71516",
+		"personId": "71516"
 	}, {
 		"billingOrder": "05",
 		"role": "Guest Star",
-		"nameId": "639710",
-		"personId": "618197",
 		"name": "Elizabeth J. Carlisle",
-		"characterName": "Shamed Woman"
+		"characterName": "Shamed Woman",
+		"nameId": "639710",
+		"personId": "618197"
 	}, {
 		"billingOrder": "06",
 		"role": "Guest Star",
-		"nameId": "691245",
-		"personId": "664581",
 		"name": "Carol Herman",
 		"characterName": "Mrs. Magee"
 	}, {
 		"billingOrder": "07",
 		"role": "Actor",
-		"nameId": "1345",
-		"personId": "1345",
 		"name": "Regis Philbin",
-		"characterName": "Pierre"
+		"characterName": "Pierre",
+		"nameId": "1345",
+		"personId": "1345"
 	}, {
 		"billingOrder": "08",
 		"role": "Actor",
-		"nameId": "15748",
-		"personId": "15748",
 		"name": "David Spade",
-		"characterName": "Christopher"
+		"characterName": "Christopher",
+		"nameId": "15748",
+		"personId": "15748"
 	}],
 	"contentRating": [{
 		"body": "Freiwillige Selbstkontrolle Fernsehen",
@@ -339,8 +337,8 @@ hash: 32-character "standard" MD5 hash of the JSON. Optional. However, in a futu
 	"hasEpisodeArtwork": true,
 	"hasSeasonArtwork": true,
 	"hasSeriesArtwork": true,
-	"hash": "230f8d91c5ca3f1f4af82b037f755417",
-	"md5": "Iw+NkcXKPx9K+CsDf3VUFw"
+	"hash": "79ff2efbf887298566b09dc62b5e5f49",
+	"md5": "ef8u+\/iHKYVmsJ3GK15fSQ"
 }
 ```
 
@@ -371,44 +369,44 @@ This is the "SH" for the same series:
 	"cast": [{
 		"billingOrder": "01",
 		"role": "Actor",
-		"nameId": "154",
-		"personId": "154",
 		"name": "Valerie Bertinelli",
-		"characterName": "Melanie Moretti"
+		"characterName": "Melanie Moretti",
+		"nameId": "154",
+		"personId": "154"
 	}, {
 		"billingOrder": "02",
 		"role": "Actor",
-		"nameId": "1918",
-		"personId": "1918",
 		"name": "Betty White",
-		"characterName": "Elka Ostrovsky"
+		"characterName": "Elka Ostrovsky",
+		"nameId": "1918",
+		"personId": "1918"
 	}, {
 		"billingOrder": "03",
 		"role": "Actor",
-		"nameId": "65675",
-		"personId": "65675",
 		"name": "Wendie Malick",
-		"characterName": "Victoria Chase"
+		"characterName": "Victoria Chase",
+		"nameId": "65675",
+		"personId": "65675"
 	}, {
 		"billingOrder": "04",
 		"role": "Actor",
-		"nameId": "71516",
-		"personId": "71516",
 		"name": "Jane Leeves",
-		"characterName": "Joy Scroggs"
+		"characterName": "Joy Scroggs",
+		"nameId": "71516",
+		"personId": "71516"
 	}],
 	"crew": [{
 		"billingOrder": "01",
 		"role": "Executive Producer",
+		"name": "Sean Hayes",
 		"nameId": "153066",
-		"personId": "86955",
-		"name": "Sean Hayes"
+		"personId": "86955"
 	}, {
 		"billingOrder": "02",
 		"role": "Executive Producer",
+		"name": "Todd Milliner",
 		"nameId": "646590",
-		"personId": "624973",
-		"name": "Todd Milliner"
+		"personId": "624973"
 	}],
 	"contentRating": [{
 		"body": "USA Parental Rating",
@@ -444,8 +442,8 @@ This is the "SH" for the same series:
 	"officialURL": "http:\/\/www.tvland.com\/prime\/shows\/hot_in_cleveland\/",
 	"hasImageArtwork": true,
 	"hasSeriesArtwork": true,
-	"hash": "aedd20aa39d1bb7538a9d8864578e2d3",
-	"md5": "rt0gqjnRu3U4qdiGRXji0w"
+	"hash": "9e47dd71d00b8a5d5af17e688a75cafa",
+	"md5": "nkfdcdALil1a8X5oinXK+g"
 }
 ```
 
@@ -475,198 +473,188 @@ This is the "SH" for the same series:
 	"cast": [{
 		"billingOrder": "01",
 		"role": "Actor",
-		"nameId": "25704",
-		"personId": "25704",
 		"name": "Harrison Ford",
-		"characterName": "Dr. Henry 'Indiana' Jones, Jr."
+		"characterName": "Dr. Henry 'Indiana' Jones, Jr.",
+		"nameId": "25704",
+		"personId": "25704"
 	}, {
 		"billingOrder": "02",
 		"role": "Actor",
-		"nameId": "35610",
-		"personId": "35610",
 		"name": "Karen Allen",
-		"characterName": "Marion Ravenwood"
+		"characterName": "Marion Ravenwood",
+		"nameId": "35610",
+		"personId": "35610"
 	}, {
 		"billingOrder": "03",
 		"role": "Actor",
-		"nameId": "74672",
-		"personId": "74672",
 		"name": "Paul Freeman",
-		"characterName": "Rene Belloq"
+		"characterName": "Rene Belloq",
+		"nameId": "74672",
+		"personId": "74672"
 	}, {
 		"billingOrder": "04",
 		"role": "Actor",
-		"nameId": "170192",
-		"personId": "169111",
 		"name": "Wolf Kahler",
-		"characterName": "Dietrich"
+		"characterName": "Dietrich",
+		"nameId": "170192",
+		"personId": "169111"
 	}, {
 		"billingOrder": "05",
 		"role": "Actor",
-		"nameId": "85233",
-		"personId": "85233",
 		"name": "Ronald Lacey",
-		"characterName": "Toht"
+		"characterName": "Toht",
+		"nameId": "85233",
+		"personId": "85233"
 	}, {
 		"billingOrder": "06",
 		"role": "Actor",
-		"nameId": "67941",
-		"personId": "67941",
 		"name": "John Rhys-Davies",
-		"characterName": "Sallah"
+		"characterName": "Sallah",
+		"nameId": "67941",
+		"personId": "67941"
 	}, {
 		"billingOrder": "07",
 		"role": "Actor",
-		"nameId": "83286",
-		"personId": "83286",
 		"name": "Denholm Elliott",
-		"characterName": "Marcus Brody"
+		"characterName": "Marcus Brody",
+		"nameId": "83286",
+		"personId": "83286"
 	}, {
 		"billingOrder": "08",
 		"role": "Actor",
-		"nameId": "151447",
-		"personId": "151352",
 		"name": "Anthony Higgins",
-		"characterName": "Gobler"
+		"characterName": "Gobler",
+		"nameId": "151447",
+		"personId": "151352"
 	}, {
 		"billingOrder": "09",
 		"role": "Actor",
-		"nameId": "3584",
-		"personId": "3584",
 		"name": "Alfred Molina",
-		"characterName": "Sapito"
+		"characterName": "Sapito",
+		"nameId": "3584",
+		"personId": "3584"
 	}],
 	"crew": [{
 		"billingOrder": "01",
 		"role": "Director",
+		"name": "Steven Spielberg",
 		"nameId": "1672",
-		"personId": "1672",
-		"name": "Steven Spielberg"
+		"personId": "1672"
 	}, {
 		"billingOrder": "02",
 		"role": "Writer",
+		"name": "Lawrence Kasdan",
 		"nameId": "884",
-		"personId": "884",
-		"name": "Lawrence Kasdan"
+		"personId": "884"
 	}, {
 		"billingOrder": "03",
 		"role": "Writer (Story)",
+		"name": "George Lucas",
 		"nameId": "23344",
-		"personId": "23344",
-		"name": "George Lucas"
+		"personId": "23344"
 	}, {
 		"billingOrder": "04",
 		"role": "Writer (Story)",
+		"name": "Philip Kaufman",
 		"nameId": "162726",
-		"personId": "162064",
-		"name": "Philip Kaufman"
+		"personId": "162064"
 	}, {
 		"billingOrder": "05",
 		"role": "Executive Producer",
+		"name": "Howard G. Kazanjian",
 		"nameId": "473903",
-		"personId": "465028",
-		"name": "Howard G. Kazanjian"
+		"personId": "465028"
 	}, {
 		"billingOrder": "06",
 		"role": "Executive Producer",
+		"name": "George Lucas",
 		"nameId": "23344",
-		"personId": "23344",
-		"name": "George Lucas"
+		"personId": "23344"
 	}, {
 		"billingOrder": "07",
 		"role": "Producer",
+		"name": "Frank Marshall",
 		"nameId": "140145",
-		"personId": "140145",
-		"name": "Frank Marshall"
+		"personId": "140145"
 	}, {
 		"billingOrder": "08",
 		"role": "Associate Producer",
+		"name": "Robert Watts",
 		"nameId": "446163",
-		"personId": "437288",
-		"name": "Robert Watts"
+		"personId": "437288"
 	}, {
 		"billingOrder": "09",
 		"role": "Original Music",
+		"name": "John Williams",
 		"nameId": "533648",
-		"personId": "516972",
-		"name": "John Williams"
+		"personId": "516972"
 	}, {
 		"billingOrder": "10",
 		"role": "Cinematography",
+		"name": "Douglas Slocombe",
 		"nameId": "473904",
-		"personId": "465029",
-		"name": "Douglas Slocombe"
+		"personId": "465029"
 	}, {
 		"billingOrder": "11",
 		"role": "Film Editing",
+		"name": "Michael Kahn",
 		"nameId": "726543",
-		"personId": "696907",
-		"name": "Michael Kahn"
+		"personId": "696907"
 	}, {
 		"billingOrder": "12",
 		"role": "Film Editing",
+		"name": "George Lucas",
 		"nameId": "23344",
-		"personId": "23344",
-		"name": "George Lucas"
+		"personId": "23344"
 	}, {
 		"billingOrder": "13",
 		"role": "Film Editing",
+		"name": "Steven Spielberg",
 		"nameId": "1672",
-		"personId": "1672",
-		"name": "Steven Spielberg"
+		"personId": "1672"
 	}, {
 		"billingOrder": "14",
 		"role": "Casting",
-		"nameId": "473905",
-		"personId": "465030",
 		"name": "Jane Feinberg"
 	}, {
 		"billingOrder": "15",
 		"role": "Casting",
+		"name": "Mike Fenton",
 		"nameId": "473906",
-		"personId": "465031",
-		"name": "Mike Fenton"
+		"personId": "465031"
 	}, {
 		"billingOrder": "16",
 		"role": "Casting",
+		"name": "Mary Selway",
 		"nameId": "431308",
-		"personId": "422433",
-		"name": "Mary Selway"
+		"personId": "422433"
 	}, {
 		"billingOrder": "17",
 		"role": "Production Designer",
-		"nameId": "424533",
-		"personId": "415658",
 		"name": "Norman Reynolds"
 	}, {
 		"billingOrder": "18",
 		"role": "Art Direction",
+		"name": "Leslie Dilley",
 		"nameId": "454627",
-		"personId": "445752",
-		"name": "Leslie Dilley"
+		"personId": "445752"
 	}, {
 		"billingOrder": "19",
 		"role": "Set Decoration",
-		"nameId": "1248906",
-		"personId": "1163439",
 		"name": "Michael Ford"
 	}, {
 		"billingOrder": "20",
 		"role": "Costume Design",
+		"name": "Deborah Nadoolman",
 		"nameId": "473907",
-		"personId": "465032",
-		"name": "Deborah Nadoolman"
+		"personId": "465032"
 	}, {
 		"billingOrder": "21",
 		"role": "Hair Stylist",
-		"nameId": "473908",
-		"personId": "465033",
 		"name": "Mike Lockey"
 	}, {
 		"billingOrder": "22",
 		"role": "Makeup Artist",
-		"nameId": "473909",
-		"personId": "465034",
 		"name": "Dickie Mills"
 	}],
 	"contentAdvisory": ["Adult Language", "Adult Situations", "Violence"],
@@ -791,8 +779,8 @@ This is the "SH" for the same series:
 	"officialURL": "http:\/\/www.indianajones.com\/",
 	"hasImageArtwork": true,
 	"hasMovieArtwork": true,
-	"hash": "92421201eccb222469389bdccd26cf09",
-	"md5": "kkISAezLIiRpOJvczSbPCQ"
+	"hash": "3dcba7a89242b68bf044408bebc17488",
+	"md5": "PcunqJJCtovwRECL68F0iA"
 }
 ```
 
