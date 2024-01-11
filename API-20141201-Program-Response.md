@@ -219,232 +219,296 @@ hash: 32-character "standard" MD5 hash of the JSON. Optional. However, in a futu
 
 ## A standard "Episode"
 ```
-{
-	"programID": "EP012599310061",
-	"resourceID": "8100033",
-	"titles": [{
-		"title120": "Hot in Cleveland",
-		"titleLanguage": "en"
-	}],
-	"descriptions": {
-		"description1000": [{
-			"descriptionLanguage": "en",
-			"description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies and the two rival hairdressers at Elka's favorite salon."
-		}],
-		"description100": [{
-			"descriptionLanguage": "en",
-			"description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies."
-		}]
-	},
-	"originalAirDate": "2012-06-06",
-	"showType": "Series",
-	"entityType": "Episode",
-	"country": ["USA"],
-	"genres": ["Sitcom"],
-	"cast": [{
-		"billingOrder": "01",
-		"role": "Actor",
-		"name": "Valerie Bertinelli",
-		"characterName": "Melanie Moretti",
-		"nameId": "154",
-		"personId": "154"
-	}, {
-		"billingOrder": "02",
-		"role": "Actor",
-		"name": "Betty White",
-		"characterName": "Elka Ostrovsky",
-		"nameId": "1918",
-		"personId": "1918"
-	}, {
-		"billingOrder": "03",
-		"role": "Actor",
-		"name": "Wendie Malick",
-		"characterName": "Victoria Chase",
-		"nameId": "65675",
-		"personId": "65675"
-	}, {
-		"billingOrder": "04",
-		"role": "Actor",
-		"name": "Jane Leeves",
-		"characterName": "Joy Scroggs",
-		"nameId": "71516",
-		"personId": "71516"
-	}, {
-		"billingOrder": "05",
-		"role": "Guest Star",
-		"name": "Elizabeth J. Carlisle",
-		"characterName": "Shamed Woman",
-		"nameId": "639710",
-		"personId": "618197"
-	}, {
-		"billingOrder": "06",
-		"role": "Guest Star",
-		"name": "Carol Herman",
-		"characterName": "Mrs. Magee"
-	}, {
-		"billingOrder": "07",
-		"role": "Actor",
-		"name": "Regis Philbin",
-		"characterName": "Pierre",
-		"nameId": "1345",
-		"personId": "1345"
-	}, {
-		"billingOrder": "08",
-		"role": "Actor",
-		"name": "David Spade",
-		"characterName": "Christopher",
-		"nameId": "15748",
-		"personId": "15748"
-	}],
-	"contentRating": [{
-		"body": "Freiwillige Selbstkontrolle Fernsehen",
-		"code": "6",
-		"country": "DEU"
-	}, {
-		"body": "USA Parental Rating",
-		"code": "TVPG",
-		"country": "USA"
-	}, {
-		"body": "Canadian Parental Rating",
-		"code": "PG",
-		"country": "CAN"
-	}, {
-		"body": "Australian Classification Board",
-		"code": "PG",
-		"country": "AUS"
-	}, {
-		"body": "Departamento de Justi\u00e7a, Classifica\u00e7\u00e3o, T\u00edtulos e Qualifica\u00e7\u00e3o",
-		"code": "10",
-		"country": "BRA"
-	}, {
-		"body": "Freiwillige Selbstkontrolle der Filmwirtschaft",
-		"code": "12",
-		"country": "FIN"
-	}, {
-		"body": "Kijkwijzer",
-		"code": "AL",
-		"country": "NLD"
-	}],
-	"episodeTitle150": "Blow Outs",
-	"metadata": [{
-		"Gracenote": {
-			"season": 3,
-			"episode": 24
-		}
-	}],
-	"duration": 1320,
-	"hasImageArtwork": true,
-	"hasEpisodeArtwork": true,
-	"hasSeasonArtwork": true,
-	"hasSeriesArtwork": true,
-	"hash": "79ff2efbf887298566b09dc62b5e5f49",
-	"md5": "ef8u+\/iHKYVmsJ3GK15fSQ"
-}
+    {
+        "programID": "EP012599310061",
+        "resourceID": "8100033",
+        "titles": [
+            {
+                "title120": "Hot in Cleveland",
+                "titleLanguage": "en"
+            }
+        ],
+        "descriptions": {
+            "description1000": [
+                {
+                    "descriptionLanguage": "en",
+                    "description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies and the two rival hairdressers at Elka's favorite salon."
+                }
+            ],
+            "description100": [
+                {
+                    "descriptionLanguage": "en",
+                    "description": "Melanie's hair blow out lasts unusually long; tensions rise among the ladies."
+                }
+            ]
+        },
+        "originalAirDate": "2012-06-06",
+        "showType": "Series",
+        "entityType": "Episode",
+        "country": [
+            "USA"
+        ],
+        "genres": [
+            "Sitcom"
+        ],
+        "cast": [
+            {
+                "billingOrder": "01",
+                "role": "Actor",
+                "name": "Valerie Bertinelli",
+                "characterName": "Melanie Moretti",
+                "nameId": "154",
+                "personId": "154"
+            },
+            {
+                "billingOrder": "02",
+                "role": "Actor",
+                "name": "Betty White",
+                "characterName": "Elka Ostrovsky",
+                "nameId": "1918",
+                "personId": "1918"
+            },
+            {
+                "billingOrder": "03",
+                "role": "Actor",
+                "name": "Wendie Malick",
+                "characterName": "Victoria Chase",
+                "nameId": "65675",
+                "personId": "65675"
+            },
+            {
+                "billingOrder": "04",
+                "role": "Actor",
+                "name": "Jane Leeves",
+                "characterName": "Joy Scroggs",
+                "nameId": "71516",
+                "personId": "71516"
+            },
+            {
+                "billingOrder": "05",
+                "role": "Guest Star",
+                "name": "Elizabeth J. Carlisle",
+                "characterName": "Shamed Woman",
+                "nameId": "639710",
+                "personId": "618197"
+            },
+            {
+                "billingOrder": "06",
+                "role": "Guest Star",
+                "name": "Carol Herman",
+                "characterName": "Mrs. Magee"
+            },
+            {
+                "billingOrder": "07",
+                "role": "Actor",
+                "name": "Regis Philbin",
+                "characterName": "Pierre",
+                "nameId": "1345",
+                "personId": "1345"
+            },
+            {
+                "billingOrder": "08",
+                "role": "Actor",
+                "name": "David Spade",
+                "characterName": "Christopher",
+                "nameId": "15748",
+                "personId": "15748"
+            }
+        ],
+        "contentRating": [
+            {
+                "body": "Freiwillige Selbstkontrolle Fernsehen",
+                "code": "6",
+                "country": "DEU"
+            },
+            {
+                "body": "USA Parental Rating",
+                "code": "TVPG",
+                "country": "USA"
+            },
+            {
+                "body": "Canadian Parental Rating",
+                "code": "PG",
+                "country": "CAN"
+            },
+            {
+                "body": "Australian Classification Board",
+                "code": "PG",
+                "country": "AUS"
+            },
+            {
+                "body": "Departamento de Justiça, Classificação, Títulos e Qualificação",
+                "code": "10",
+                "country": "BRA"
+            },
+            {
+                "body": "Freiwillige Selbstkontrolle der Filmwirtschaft",
+                "code": "12",
+                "country": "FIN"
+            },
+            {
+                "body": "Kijkwijzer",
+                "code": "AL",
+                "country": "NLD"
+            }
+        ],
+        "episodeTitle150": "Blow Outs",
+        "metadata": [
+            {
+                "TVmaze": {
+                    "season": 3,
+                    "episode": 24,
+                    "url": "https://www.tvmaze.com/episodes/32477/hot-in-cleveland-3x24-blow-outs"
+                }
+            },
+            {
+                "Gracenote": {
+                    "season": 3,
+                    "episode": 24
+                }
+            }
+        ],
+        "duration": 1320,
+        "hasImageArtwork": true,
+        "hasEpisodeArtwork": true,
+        "hasSeasonArtwork": true,
+        "hasSeriesArtwork": true,
+        "hash": "1a0e4fac463155130bd989b021fbe646",
+        "md5": "Gg5PrEYxVRML2YmwIfvmRg"
+    }
 ```
 
 This is the "SH" for the same series:
 ```
 {
-	"programID": "SH012599310000",
-	"resourceID": "8100033",
-	"titles": [{
-		"title120": "Hot in Cleveland",
-		"titleLanguage": "en"
-	}],
-	"descriptions": {
-		"description1000": [{
-			"descriptionLanguage": "en",
-			"description": "When their plane has trouble while on a flight to Paris, three glamorous LA women find themselves in a completely new and unexpected place. Feeling the need for a girls-only, once-in-a-lifetime trip, Melanie cashes in her airline miles to finance a trip to the city of light for herself and her two best friends, Joy and Victoria, all \"of a certain age\" and feeling less than desirable. They never make it to Paris, though -- when the stricken plane lands in Cleveland, the women suddenly find they're popular with the men there. Realizing that while they may be lukewarm in LA, they're hot in Cleveland, the women decide to relocate. They immediately fall in love with their rental house. It takes a little longer, however, for them to warm up to the house's longtime caretaker (Betty White)."
-		}],
-		"description100": [{
-			"descriptionLanguage": "en",
-			"description": "Best friends rediscover themselves in Ohio."
-		}]
-	},
-	"originalAirDate": "2010-06-16",
-	"showType": "Series",
-	"entityType": "Series",
-	"country": ["USA"],
-	"genres": ["Sitcom"],
-	"cast": [{
-		"billingOrder": "01",
-		"role": "Actor",
-		"name": "Valerie Bertinelli",
-		"characterName": "Melanie Moretti",
-		"nameId": "154",
-		"personId": "154"
-	}, {
-		"billingOrder": "02",
-		"role": "Actor",
-		"name": "Betty White",
-		"characterName": "Elka Ostrovsky",
-		"nameId": "1918",
-		"personId": "1918"
-	}, {
-		"billingOrder": "03",
-		"role": "Actor",
-		"name": "Wendie Malick",
-		"characterName": "Victoria Chase",
-		"nameId": "65675",
-		"personId": "65675"
-	}, {
-		"billingOrder": "04",
-		"role": "Actor",
-		"name": "Jane Leeves",
-		"characterName": "Joy Scroggs",
-		"nameId": "71516",
-		"personId": "71516"
-	}],
-	"crew": [{
-		"billingOrder": "01",
-		"role": "Executive Producer",
-		"name": "Sean Hayes",
-		"nameId": "153066",
-		"personId": "86955"
-	}, {
-		"billingOrder": "02",
-		"role": "Executive Producer",
-		"name": "Todd Milliner",
-		"nameId": "646590",
-		"personId": "624973"
-	}],
-	"contentRating": [{
-		"body": "USA Parental Rating",
-		"code": "TVPG",
-		"country": "USA"
-	}, {
-		"body": "Freiwillige Selbstkontrolle Fernsehen",
-		"code": "6",
-		"country": "DEU"
-	}, {
-		"body": "Canadian Parental Rating",
-		"code": "PG",
-		"country": "CAN"
-	}, {
-		"body": "Australian Classification Board",
-		"code": "PG",
-		"country": "AUS"
-	}, {
-		"body": "Departamento de Justi\u00e7a, Classifica\u00e7\u00e3o, T\u00edtulos e Qualifica\u00e7\u00e3o",
-		"code": "10",
-		"country": "BRA"
-	}, {
-		"body": "Mediakasvatus- ja kuvaohjelmayksikk\u00f6",
-		"code": "K7",
-		"country": "FIN"
-	}, {
-		"body": "Kijkwijzer",
-		"code": "AL",
-		"country": "NLD",
-		"contentWarning": ["Coarse Language"]
-	}],
-	"duration": 1800,
-	"officialURL": "http:\/\/www.tvland.com\/prime\/shows\/hot_in_cleveland\/",
-	"hasImageArtwork": true,
-	"hasSeriesArtwork": true,
-	"hash": "9e47dd71d00b8a5d5af17e688a75cafa",
-	"md5": "nkfdcdALil1a8X5oinXK+g"
-}
+        "programID": "SH012599310000",
+        "resourceID": "8100033",
+        "titles": [
+            {
+                "title120": "Hot in Cleveland",
+                "titleLanguage": "en"
+            }
+        ],
+        "descriptions": {
+            "description1000": [
+                {
+                    "descriptionLanguage": "en",
+                    "description": "When their plane has trouble while on a flight to Paris, three glamorous LA women find themselves in a completely new and unexpected place. Feeling the need for a girls-only, once-in-a-lifetime trip, Melanie cashes in her airline miles to finance a trip to the city of light for herself and her two best friends, Joy and Victoria, all \"of a certain age\" and feeling less than desirable. They never make it to Paris, though -- when the stricken plane lands in Cleveland, the women suddenly find they're popular with the men there. Realizing that while they may be lukewarm in LA, they're hot in Cleveland, the women decide to relocate. They immediately fall in love with their rental house. It takes a little longer, however, for them to warm up to the house's longtime caretaker (Betty White)."
+                }
+            ],
+            "description100": [
+                {
+                    "descriptionLanguage": "en",
+                    "description": "Best friends rediscover themselves in Ohio."
+                }
+            ]
+        },
+        "originalAirDate": "2010-06-16",
+        "showType": "Series",
+        "entityType": "Series",
+        "country": [
+            "USA"
+        ],
+        "genres": [
+            "Sitcom"
+        ],
+        "cast": [
+            {
+                "billingOrder": "01",
+                "role": "Actor",
+                "name": "Valerie Bertinelli",
+                "characterName": "Melanie Moretti",
+                "nameId": "154",
+                "personId": "154"
+            },
+            {
+                "billingOrder": "02",
+                "role": "Actor",
+                "name": "Betty White",
+                "characterName": "Elka Ostrovsky",
+                "nameId": "1918",
+                "personId": "1918"
+            },
+            {
+                "billingOrder": "03",
+                "role": "Actor",
+                "name": "Wendie Malick",
+                "characterName": "Victoria Chase",
+                "nameId": "65675",
+                "personId": "65675"
+            },
+            {
+                "billingOrder": "04",
+                "role": "Actor",
+                "name": "Jane Leeves",
+                "characterName": "Joy Scroggs",
+                "nameId": "71516",
+                "personId": "71516"
+            }
+        ],
+        "crew": [
+            {
+                "billingOrder": "01",
+                "role": "Executive Producer",
+                "name": "Sean Hayes",
+                "nameId": "153066",
+                "personId": "86955"
+            },
+            {
+                "billingOrder": "02",
+                "role": "Executive Producer",
+                "name": "Todd Milliner",
+                "nameId": "646590",
+                "personId": "624973"
+            }
+        ],
+        "contentRating": [
+            {
+                "body": "USA Parental Rating",
+                "code": "TVPG",
+                "country": "USA"
+            },
+            {
+                "body": "Freiwillige Selbstkontrolle Fernsehen",
+                "code": "6",
+                "country": "DEU"
+            },
+            {
+                "body": "Canadian Parental Rating",
+                "code": "PG",
+                "country": "CAN"
+            },
+            {
+                "body": "Australian Classification Board",
+                "code": "PG",
+                "country": "AUS"
+            },
+            {
+                "body": "Departamento de Justiça, Classificação, Títulos e Qualificação",
+                "code": "10",
+                "country": "BRA"
+            },
+            {
+                "body": "Mediakasvatus- ja kuvaohjelmayksikkö",
+                "code": "K7",
+                "country": "FIN"
+            },
+            {
+                "body": "Kijkwijzer",
+                "code": "AL",
+                "country": "NLD",
+                "contentWarning": [
+                    "Coarse Language"
+                ]
+            }
+        ],
+        "duration": 1800,
+        "officialURL": "http://www.tvland.com/prime/shows/hot_in_cleveland/",
+        "hasImageArtwork": true,
+        "hasSeriesArtwork": true,
+        "hash": "9e47dd71d00b8a5d5af17e688a75cafa",
+        "md5": "nkfdcdALil1a8X5oinXK+g"
+    }
 ```
 
 ## A standard "Movie"
