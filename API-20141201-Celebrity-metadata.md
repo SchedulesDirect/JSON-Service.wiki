@@ -2,7 +2,7 @@ Your code must be able to process UTF-8 characters.
 
 You can obtain additional information about a celebrity by accessing the celebrity endpoint:
 
-GET https://json.schedulesdirect.org/20141201/celebrity/{personID|nameID}
+GET https://json.schedulesdirect.org/20141201/celebrity/{personId|nameId}
 
 **Token: Required**
 
@@ -13,7 +13,7 @@ GET https://json.schedulesdirect.org/20141201/celebrity/68293
 Response:
 ```
 {
-    "personID": "68293",
+    "personId": "68293",
     "updateDate": "2025-01-07T04:25:21Z",
     "type": "Person",
     "gender": "Female",
@@ -24,7 +24,7 @@ Response:
             "firstName": "Lauren",
             "lastName": "Graham",
             "isPrimary": true,
-            "nameID": "68293"
+            "nameId": "68293"
         }
     ],
     "mediography": [
@@ -399,7 +399,7 @@ And the response is:
 }
 ```
 
-Then your request is incorrectly formatted; check to ensure that you don't have a trailing slash after the personID / nameID.
+Then your request is incorrectly formatted; check to ensure that you don't have a trailing slash after the personId / nameId.
 
 
 ***
@@ -416,12 +416,12 @@ And the response is:
     "response": "INVALID_PERSONID",
     "code": 2109,
     "serverID": "20141201.debug",
-    "message": "Could not find personID:1",
+    "message": "Could not find personId:1",
     "datetime": "2025-01-14T23:34:50Z"
 }
 ```
 
-Then there is no data for that personID; the error message will indicate which personID you requested; in this case the data for personID "1" isn't available on the server.
+Then there is no data for that personId; the error message will indicate which personId you requested; in this case the data for personId "1" isn't available on the server.
 
 
 ***
@@ -429,7 +429,7 @@ Then there is no data for that personID; the error message will indicate which p
 # Fields
 
 ***
-personID: stringified number. Mandatory. Do not convert this to an integer.
+personId: stringified number. Mandatory. Do not convert this to an integer.
 ***
 updateDate: The date that the record was updated. Mandatory.
 ***
@@ -456,7 +456,7 @@ names: array containing names that this person is known as. Mandatory to have at
 * nameSuffix: string. Optional.
 * nameLanguage: string. Optional.
 * isPrimary: boolean. Optional.
-* nameID: stringified number. Mandatory. One personID may have multiple nameIDs. See personID 314 ("Cher") as an example. Do not convert this to an integer.
+* nameId: stringified number. Mandatory. One personId may have multiple nameIds. See personId 314 ("Cher") as an example. Do not convert this to an integer.
 ***
 mediography: array containing the programs that this person has been in. Optional. Each mediography element consists of the following fields:
 * programID: string, 14 characters. Mandatory.
