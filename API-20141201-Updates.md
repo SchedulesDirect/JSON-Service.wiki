@@ -1,5 +1,7 @@
 2025-01-14: Add celebrity endpoint.
 
+2025-01-14: Provide details on the maximum number of tokens which will be issued within 24 hours.
+
 2022-10-01: Require token in order to download image index and images.
 
 2020-05-10: Updated stationLogo response to add categories and additional logos available.
