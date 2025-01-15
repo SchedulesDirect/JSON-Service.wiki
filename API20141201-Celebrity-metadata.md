@@ -426,3 +426,58 @@ Then there is no data for that personID; the error message will indicate which p
 ***
 
 # Fields
+
+***
+personID: stringified number. Mandatory. Do not convert this to an integer.
+***
+updateDate: The date that the record was updated. Mandatory.
+***
+type: string. [Animal|Group|Other|Person]. Mandatory.
+***
+gender: [Male|Female|Non-Binary]. Optional.
+***
+birthPlace: string. Optional.
+***
+birthDate: string. Optional.
+***
+deathDate: string. Optional.
+***
+deathPlace: string. Optional.
+***
+deathCause: string. Optional.
+***
+names: array containing names that this person is known as. Mandatory to have at least one entry. Each name element consists of the following fields:
+
+* firstName: string. Mandatory.
+* middleName: string. Optional.
+* lastName: string. Optional.
+* namePrefix: string. Optional.
+* nameSuffix: string. Optional.
+* nameLanguage: string. Optional.
+* isPrimary: boolean. Optional.
+* nameID: stringified number. Mandatory. One personID may have multiple nameIDs. See personID 314 ("Cher") as an example. Do not convert this to an integer.
+***
+mediography: array containing the programs that this person has been in. Optional. Each mediography element consists of the following fields:
+* programID: string, 14 characters. Mandatory.
+* title: string. Mandatory.
+* programTitleLanguage: string.
+* programType: string. Optional. [Movie|Show]
+* credits: array containing the credits for this particular mediography element. Each credit element consists of the following fields:
+    * role: string. Mandatory.
+    * characterName: string. Optional.
+* year: string. The year of this mediography element. Optional.
+***
+awards: array containing awards that this person has been nominated for / won. Optional. Each awards element consists of the following fields:
+* awardName: string. Mandatory.
+* awardCategory: string. Mandatory.
+* awardYear: string. Mandatory.
+* wonAward: boolean. Mandatory.
+***
+images: array containing images for this celebrity. Optional. Each image element consists of the following fields:
+* width: stringified number. Mandatory.
+* height: stringified number. Mandatory.
+* uri: string. Mandatory.
+* ratio: string. Mandatory.
+* aspect: string. Mandatory.
+* category: string. Mandatory.
+* lastUpdate: string. Mandatory.
