@@ -15,6 +15,7 @@ Response:
 {
     "personID": "68293",
     "updateDate": "2025-01-07T04:25:21Z",
+    "type": "Person",
     "gender": "Female",
     "birthPlace": "Honolulu, Hawaii, USA",
     "birthDate": "1967-03-16",
