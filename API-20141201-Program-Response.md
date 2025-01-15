@@ -167,10 +167,10 @@ found with "MV" programIDs.  Consists of the following fields:
 ***
 
 cast - array of cast members. Optional. Each cast member element consists of the following fields:
-* personID: string for this person. Used to retrieve images.  Optional.
-* nameID: string for this person. Used to differentiate people that have
+* personId: string for this person. Used to retrieve images.  Optional.
+* nameId: string for this person. Used to differentiate people that have
 various names, such as due to marriage, divorce, etc.  Optional.  **Actors
-in adult movies will typically not have a personID or nameID.**
+in adult movies will typically not have a personId or nameId.**
 * name: string indicating the person's name. Mandatory.
 * role: string indicating what role this person had. Mandatory.
 * characterName: string indicating the name of the character this person played. Optional.
