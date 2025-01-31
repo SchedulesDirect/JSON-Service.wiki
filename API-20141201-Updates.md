@@ -1,3 +1,5 @@
+2025-01-31: Add details on responses which are returned when requesting images if there are no downloads remaining for the user in this time period.
+
 2025-01-14: Add celebrity endpoint.
 
 2025-01-14: Provide details on the maximum number of tokens which will be issued within 24 hours.
