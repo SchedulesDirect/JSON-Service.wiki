@@ -1,3 +1,5 @@
+2025-02-11: Add details on code 5000 when making an image request.
+
 2025-01-31: Add details on responses which are returned when requesting images if there are no downloads remaining for the user in this time period.
 
 2025-01-14: Add celebrity endpoint.
