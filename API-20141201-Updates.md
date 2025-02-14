@@ -1,3 +1,5 @@
+2025-02-13: Update error code table; add code 2055. Debugging connections must be coordinate with SchedulesDirect.
+
 2025-02-12: Update error code table with all current error codes and human-readable explanations.
 
 2025-02-11: Add details on code 5000 when making an image request.
