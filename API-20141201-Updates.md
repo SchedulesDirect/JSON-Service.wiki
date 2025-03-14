@@ -1,6 +1,8 @@
+2025-03-13: Add field to token request to force generation of a new token instead of returning an existing token. Add tokenExpires field to status response.
+
 2025-03-06: Update information about issuing tokens; a token is valid for 24 hours, and any valid login during that 24 hour period will return the same token.
 
-2025-02-13: Update error code table; add code 2055. Debugging connections must be coordinate with SchedulesDirect.
+2025-02-13: Update error code table; add code 2055. Debugging connections must be coordinated with SchedulesDirect.
 
 2025-02-12: Update error code table with all current error codes and human-readable explanations.
 
