@@ -1,3 +1,5 @@
+2025-03-15: Add note that useragent must include the version of the software for troubleshooting and to assist users in updating to the latest version of the grabber software.
+
 2025-03-13: Add field to token request to force generation of a new token instead of returning an existing token. Add tokenExpires field to status response.
 
 2025-03-06: Update information about issuing tokens; a token is valid for 24 hours, and any valid login during that 24 hour period will return the same token.
