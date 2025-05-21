@@ -1,3 +1,5 @@
+2025-05-20: Add information about the image counter reset; it's at 00:00Z every day.
+
 2025-05-19: Add details about the token response to include the serverTime field and that it can be used to determine if a client system clock is incorrect.
 
 2025-03-15: Add note that useragent must include the version of the software for troubleshooting and to assist users in updating to the latest version of the grabber software.
