@@ -1,3 +1,5 @@
+2025-07-13: Update error code table; add code 4010. Anti-fraud measure. Subscribers can open a ticket to increase the number of IP addresses they source from by opening a ticket with support.
+
 2025-05-20: Add information about the image counter reset; it's at 00:00Z every day.
 
 2025-05-19: Add details about the token response to include the serverTime field and that it can be used to determine if a client system clock is incorrect.
