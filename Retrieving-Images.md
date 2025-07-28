@@ -109,7 +109,7 @@ POST https://json.schedulesdirect.org/20141201/metadata/programs/
 GET https://json.schedulesdirect.org/20141201/metadata/programs/{programID}
 ```
 
-**Token: Not Required**
+**Token: Required**
 
 If you wish to retrieve multiple indexes, use the POST endpoint.
 
