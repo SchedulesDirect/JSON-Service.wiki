@@ -4,6 +4,12 @@
 
 2025-08-08: be explicit about the responses the application might get for token requests.
 
+2025-08-08: be explicit that image URIs are ephemeral.
+
+2025-08-08: update documentation regarding program metadata; using the left-most 10 characters is deprecated.
+
+2025-08-08: be explicit that celebrity images and biography must use the personId element.
+
 2025-07-13: Update error code table; add code 4010. Anti-fraud measure. Subscribers can open a ticket to increase the number of IP addresses they source from by opening a ticket with support.
 
 2025-05-20: Add information about the image counter reset; it's at 00:00Z every day.
