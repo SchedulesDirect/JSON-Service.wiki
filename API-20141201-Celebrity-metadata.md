@@ -2,7 +2,7 @@ Your code must be able to process UTF-8 characters.
 
 You can obtain additional information about a celebrity by accessing the celebrity endpoint:
 
-GET https://json.schedulesdirect.org/20141201/celebrity/{personId|nameId}
+GET https://json.schedulesdirect.org/20141201/celebrity/{personId}
 
 **Token: Required**
 
@@ -393,13 +393,13 @@ And the response is:
 {
     "response": "INCORRECT_REQUEST",
     "code": 1008,
-    "serverID": "20141201.debug",
+    "serverID": "20141201.web.1",
     "message": "The request is improperly formatted.",
     "datetime": "2025-01-14T23:31:49Z"
 }
 ```
 
-Then your request is incorrectly formatted; check to ensure that you don't have a trailing slash after the personId / nameId.
+Then your request is incorrectly formatted; check to ensure that you don't have a trailing slash after the personId.
 
 
 ***
@@ -415,7 +415,7 @@ And the response is:
 {
     "response": "INVALID_PERSONID",
     "code": 2109,
-    "serverID": "20141201.debug",
+    "serverID": "20141201.web.1",
     "message": "Could not find personId:1",
     "datetime": "2025-01-14T23:34:50Z"
 }
@@ -433,7 +433,7 @@ personId: stringified number. Mandatory. Do not convert this to an integer.
 ***
 updateDate: The date that the record was updated. Mandatory.
 ***
-type: string. [Animal|Group|Other|Person]. Mandatory.
+type: string. [Group|Other|Person]. Mandatory.
 ***
 gender: [Male|Female|Non-Binary]. Optional.
 ***
