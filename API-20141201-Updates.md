@@ -1,4 +1,4 @@
-2025-08-08: be explicit that the client must sent `Content-Type:application/json` in the header.
+2025-08-08: be explicit that the client must send `Content-Type:application/json` in the header.
 
 2025-07-13: Update error code table; add code 4010. Anti-fraud measure. Subscribers can open a ticket to increase the number of IP addresses they source from by opening a ticket with support.
 
