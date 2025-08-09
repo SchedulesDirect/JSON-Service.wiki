@@ -1,14 +1,16 @@
-2025-08-08: be explicit that the client must send `Content-Type:application/json` in the header.
+2025-08-09: Update error code table; code 1011 is returned if the application isn't using `Content-Type:application/json` in the header.
 
-2025-08-08: be explicit that the 24h token timer is based on the time of the first request.
+2025-08-08: Be explicit that the client must send `Content-Type:application/json` in the header.
 
-2025-08-08: be explicit about the responses the application might get for token requests.
+2025-08-08: Be explicit that the 24h token timer is based on the time of the first request.
 
-2025-08-08: be explicit that image URIs are ephemeral.
+2025-08-08: Be explicit about the responses the application might get for token requests.
 
-2025-08-08: update documentation regarding program metadata; using the left-most 10 characters is deprecated.
+2025-08-08: Be explicit that image URIs are ephemeral.
 
-2025-08-08: be explicit that celebrity images and biography must use the personId element.
+2025-08-08: Update documentation regarding program metadata; using the left-most 10 characters is deprecated.
+
+2025-08-08: Be explicit that celebrity images and biography must use the personId element.
 
 2025-07-13: Update error code table; add code 4010. Anti-fraud measure. Subscribers can open a ticket to increase the number of IP addresses they source from by opening a ticket with support.
 
