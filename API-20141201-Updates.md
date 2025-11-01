@@ -1,4 +1,4 @@
-2025-11-01: Add Code 4004 error. Add Code 4008 error.
+2025-11-01: Add Code 4003 error. Add Code 4004 error. Add Code 4008 error.
 
 2025-10-27: Enumerate errors that may be encountered during the login process.
 
