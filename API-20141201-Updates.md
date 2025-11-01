@@ -1,3 +1,5 @@
+2025-11-01: Add Code 4004 error.
+
 2025-10-27: Enumerate errors that may be encountered during the login process.
 
 2025-08-09: Update error code table; code 1011 is returned if the application isn't using `Content-Type:application/json` in the header.
