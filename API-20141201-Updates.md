@@ -1,4 +1,4 @@
-2025-11-07: Detail the HTTP response code for Code 5002 and Code 5003 errors.
+2025-11-07: Detail the HTTP response code for Code 5000, Code 5002 and Code 5003 errors.
 
 2025-11-01: Add Code 4002 error. Add Code 4003 error. Add Code 4004 error. Add Code 4008 error.
 
