@@ -1,3 +1,5 @@
+2025-12-01: Deprecated the Automapping endpoint; it wasn't being used.
+
 2025-11-23: Add an accountExpiration field as a UNIX epoch time which is returned in a status call. Add accountExpiration field to code 4001. Add ip_isblocked endpoint.
 
 2025-11-07: Detail the HTTP response code for Code 5000, Code 5002 and Code 5003 errors.
