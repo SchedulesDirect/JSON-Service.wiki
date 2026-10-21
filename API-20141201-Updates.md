@@ -1,3 +1,5 @@
+2026-10-21: Correct the image download counter reset for codes 5002 and 5003 (00:00Z, not 24h from the first download). State the token request limit (100 in 24 hours, counted from the first request; every request counts). Document code 5004 and the code 1050 response from ip_isblocked. Update the error code table: correct the name of code 5003; add codes 1012, 1050, 2006, 3002 and 4000.
+
 2025-12-01: Deprecated the Automapping endpoint; it wasn't being used.
 
 2025-11-23: Add an accountExpiration field as a UNIX epoch time which is returned in a status call. Add accountExpiration field to code 4001. Add ip_isblocked endpoint.
