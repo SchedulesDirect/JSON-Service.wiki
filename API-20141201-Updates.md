@@ -1,3 +1,5 @@
+2026-10-29: Note that `/programs` can briefly return a newer MD5 for a program than the schedules that list it, and how clients should store it. Clarify how often schedules are refreshed and how often clients should sync.
+
 2026-10-21: Correct the image download counter reset for codes 5002 and 5003 (00:00Z, not 24h from the first download). State the token request limit (100 in 24 hours, counted from the first request; every request counts). Document code 5004 and the code 1050 response from ip_isblocked. Update the error code table: correct the name of code 5003; add codes 1012, 1050, 2006, 3002 and 4000.
 
 2025-12-01: Deprecated the Automapping endpoint; it wasn't being used.
