@@ -9,8 +9,10 @@ POST https://json.schedulesdirect.org/20141201/token
 with the body (click the "Raw" button) of the POST being:
 
 ```
-{"username":"rkulagow@rocketmail.com", "password":"sha1hexpassword"}
+{"username":"yourusername", "password":"sha1hexpassword"}
 ```
+
+**NOTE**: "username" is the member's Schedules Direct username, the one used to log in to the website. Don't send the account's email address unless the username itself is an email address.
 
 The password field is the sha1_hex hash of the user's password, resulting in a 40-character string being passed to the server. The hash must be sent in lowercase.
 
