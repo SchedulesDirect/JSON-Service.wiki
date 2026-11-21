@@ -1,4 +1,9 @@
-2026-11-21: Image redirects: the host of the 303 Location can change (S3, CloudFront, Cloudflare R2); follow it without checking the host. Station logos: the stationLogo examples show the current logo URLs (`logos.json.schedulesdirect.org` with a `?v=` query string); use each URL exactly as given. Schedule MD5s: lastModified changes only when a date's schedule content changes. Token request: "username" is the Schedules Direct username, not the email address; the example no longer shows an email address (issue #76).
+2026-11-21:
+
+* Image redirects: the host of the 303 Location can change (S3, CloudFront, Cloudflare R2); follow it without checking the host.
+* Station logos: the stationLogo examples show the current logo URLs (`logos.json.schedulesdirect.org` with a `?v=` query string); use each URL exactly as given.
+* Schedule MD5s: lastModified changes only when a date's schedule content changes.
+* Token request: "username" is the Schedules Direct username, not the email address; the example no longer shows an email address (issue #76).
 
 2026-11-04: Add code 4011 (CLIENT_UPGRADE_REQUIRED): a client version below the minimum Schedules Direct accepts for that client is refused, on any request, with HTTP 400.
 
