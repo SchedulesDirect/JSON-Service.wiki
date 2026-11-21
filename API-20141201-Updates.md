@@ -1,3 +1,5 @@
+2026-11-21: Image redirects: the host of the 303 Location can change (S3, CloudFront, Cloudflare R2); follow it without checking the host. Station logos: the stationLogo examples show the current logo URLs (`logos.json.schedulesdirect.org` with a `?v=` query string); use each URL exactly as given. Schedule MD5s: lastModified changes only when a date's schedule content changes.
+
 2026-11-04: Add code 4011 (CLIENT_UPGRADE_REQUIRED): a client version below the minimum Schedules Direct accepts for that client is refused, on any request, with HTTP 400. Add it to the error code table.
 
 2026-10-29: Note that `/programs` can briefly return a newer MD5 for a program than the schedules that list it, and how clients should store it. Clarify how often schedules are refreshed and how often clients should sync.

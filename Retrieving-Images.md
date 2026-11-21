@@ -206,7 +206,9 @@ So:
 GET https://json.schedulesdirect.org/20141201/image/assets/p184655_b_h3_aa.jpg
 
 This will send your client a 303 redirect which it must follow in order to
-retrieve the actual image.
+retrieve the actual image. The redirect URL is valid for 120 seconds; do not cache it. The host in the
+redirect can change without notice; follow the 303 to whatever Location is returned and don't hard-code
+a particular host.
 
 **NOTE**: If the URI is already "complete" and contains the S3 URL, then
 your client should access S3 directly.
