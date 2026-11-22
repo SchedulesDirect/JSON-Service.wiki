@@ -1,3 +1,5 @@
+2026-11-22: Program artwork: the documentation now shows only the full 14-character programID for `/metadata/programs/`.
+
 2026-11-21:
 
 * Image redirects: the host of the 303 Location can change (S3, CloudFront, Cloudflare R2); follow it without checking the host.

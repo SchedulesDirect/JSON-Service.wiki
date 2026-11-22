@@ -113,29 +113,19 @@ GET https://json.schedulesdirect.org/20141201/metadata/programs/{programID}
 
 If you wish to retrieve multiple indexes, use the POST endpoint.
 
-For backwards compatibility, you may either send the leftmost 10 characters
-of the programID:
+Send the full 14-character programID:
 
 ```
-["SH00712240", "EP00714290"]
+["SH007122400000", "EP007142900001"]
 ```
 
-or the full 14 characters.
-
-**NOTE**: 10-character programIDs for images is end-of-life as of API-20141201.
-The next API will require a 14-character programID for images.
-
-The response from the API will return an index of what content is available.
-
-If you send the leftmost 10 for an EP type, you will receive the SH program
-artwork because the server won't know which episode image artwork to reply with.
-
-**NOTE**: to receive specific artwork for "hasEpisodeArtwork", "hasMovieArtwork"
-or "hasSportsArtwork", you must send the full 14 character programID.
+The response from the API will return an index of what content is available,
+including episode-specific artwork for programs with "hasEpisodeArtwork",
+"hasMovieArtwork" or "hasSportsArtwork".
 
 ```
 [{"uri":"assets/p282288_b_h3_aa.jpg","height":"270","width":"360","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h5_aa.jpg","height":"135","width":"180","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h6_aa.jpg","height":"540","width":"720","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_h9_aa.jpg","height":"1080","width":"1440","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v2_aa.jpg","height":"180","width":"135","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v3_aa.jpg","height":"360","width":"270","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v4_aa.jpg","height":"720","width":"540","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v5_aa.jpg","height":"360","width":"240","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v6_aa.jpg","height":"180","width":"120","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v7_aa.jpg","height":"720","width":"480","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v8_aa.jpg","height":"1440","width":"960","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}},{"uri":"assets/p282288_b_v9_aa.jpg","height":"1440","width":"1080","primary":"true","category":"Banner","caption":{"content":"Rock","lang":"en"}}]
-{"response":"ERROR","code":6000,"serverID":"20140530.1","message":"This request (EP00714290) is invalid.","datetime":"2014-10-03T18:29:20Z"}
+{"response":"ERROR","code":6000,"serverID":"20140530.1","message":"This request (EP007142900001) is invalid.","datetime":"2014-10-03T18:29:20Z"}
 ```
 
 Each element is JSON, but the entire response is **not**.
