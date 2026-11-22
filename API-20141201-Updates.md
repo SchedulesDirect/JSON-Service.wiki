@@ -1,4 +1,7 @@
-2026-11-22: Program artwork: the documentation now shows only the full 14-character programID for `/metadata/programs/`.
+2026-11-22:
+
+* Program artwork: the documentation now shows only the full 14-character programID for `/metadata/programs/`.
+* Program artwork: a programID with no artwork returns code 6000 with the message "No artwork is available for this programID." (a programID that doesn't exist still says "Could not find requested programID."); documented with an example.
 
 2026-11-21:
 
