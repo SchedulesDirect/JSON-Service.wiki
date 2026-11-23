@@ -1,3 +1,7 @@
+2026-11-23:
+
+* Compression is required: send `Accept-Encoding: gzip, deflate` on every request, including `/metadata/programs/`, and decompress the response according to `Content-Encoding`. Clients that send only `deflate` now get deflate (raw, RFC 1951); before, only gzip was supported and those responses were sent uncompressed.
+
 2026-11-22:
 
 * Program artwork: the documentation now shows only the full 14-character programID for `/metadata/programs/`.
